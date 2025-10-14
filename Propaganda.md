@@ -8,5 +8,8 @@ The people have answered the call. Demokratia is a full set of World of Warcraft
 ## Focus on Dungeons
 The Watcher is likely to succeed on creating passable UI experience for raids content. Dungeons however are so much more dynamic and diverse, and his lackeys are quite likely to fail. Hence the majority of effort in designing Demokratia has been put to features pertaining mostly to dungeons, whilst the design scales to raids as well.
 
+## Engineering is important
+While a lot of combat related UI modifications tend to be designed to be constantly maintained by the author, this is not the case with Demokratia. Demokratia is designed to be as maintenance free as possible to show what can be done with engineering solutions instead of raw manpower. These engineering solutions could be very easily appropriated by the The Watcher, making the life of all the people's of Azeroth a lot better.
+
 <img width="482" height="2003" alt="Screenshot 2025-10-14 121252" src="https://github.com/user-attachments/assets/1462559c-369b-4292-b6cd-d3f08f1a7666" />
 
