@@ -5,6 +5,8 @@ From [Ancient Greek](https://en.wikipedia.org/wiki/Ancient_Greek_language): δη
 
 The people have answered the call. Demokratia is a full set of World of Warcraft UI modifications designed to make combat and interacting with enemies feel like a coherent system that also teaches the players what they should be doing. The educational design is completely missing in the default UI, which helps to create an environment where new players are completely lost, and even advanced players struggle to find out what is actually happening.
 
+<img width="683" height="708" alt="image" src="https://github.com/user-attachments/assets/d0db5d2c-1d5d-4a5c-ad02-a0f3ab5824de" /><img width="460" height="608" alt="image" src="https://github.com/user-attachments/assets/eaed80e1-27e0-4292-84d5-acb1ee4daeec" />
+
 ## Focus on Dungeons
 The Watcher is likely to succeed on creating passable UI experience for raids content. Dungeons however are so much more dynamic and diverse, and his lackeys are quite likely to fail. Hence the majority of effort in designing Demokratia has been put to features pertaining mostly to dungeons, whilst the design scales to raids as well.
 
