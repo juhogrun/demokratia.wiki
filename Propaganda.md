@@ -11,5 +11,8 @@ The Watcher is likely to succeed on creating passable UI experience for raids co
 ## Engineering is Important
 While a lot of combat related UI modifications tend to be designed to be constantly maintained by the author, this is not the case with Demokratia. Demokratia is designed to be as maintenance free as possible to show what can be done with engineering solutions instead of raw manpower. These engineering solutions could be very easily appropriated by the The Watcher, making the life of all the peoples of Azeroth a lot better.
 
+## The Components
+The Demokratia Project is delivered in multiple individual components. The bulk of the features are put to the Demokratia WeakAura that contains almost everything. Additionally, Demokratia Plater Profile contains nameplate layout modifications and Grid2 plugins contain unit frame modifications.
+
 <img width="482" height="2003" alt="Screenshot 2025-10-14 121252" src="https://github.com/user-attachments/assets/1462559c-369b-4292-b6cd-d3f08f1a7666" />
 
