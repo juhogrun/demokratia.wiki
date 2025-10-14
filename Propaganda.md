@@ -16,11 +16,11 @@ An adventurer facing a difficult dungeon without and with the help of Demokratia
 ## Engineering is Important
 While a lot of combat related UI modifications tend to be designed to be constantly maintained by the author, this is not the case with Demokratia. Demokratia is designed to be as maintenance free as possible to show what can be done with engineering solutions instead of raw manpower. These engineering solutions could be very easily appropriated by the The Watcher, making the life of all the peoples of Azeroth a lot better.
 
-## The Components
-The Demokratia Project is delivered in multiple individual components. The bulk of the features are put to the Demokratia WeakAura that contains almost everything. Additionally, Demokratia Plater Profile contains nameplate layout modifications and Grid2 plugins and profile contain unit frame modifications.
-
 ## License to Kill
 All of the work in Demokratia is licensed under GPLv3, so even if The Watcher sends assassins after the project, it will survive. Also, all the code is written by a single individual who is willing to dual license the code if necessary, so it can be integrated to commercial projects without releasing all the source code.
+
+## The Components
+The Demokratia Project is delivered in multiple individual components. The bulk of the features are put to the Demokratia WeakAura that contains almost everything. Additionally, Demokratia Plater Profile contains nameplate layout modifications and Grid2 plugins and profile contain unit frame modifications.
 
 <img width="482" height="2003" alt="Screenshot 2025-10-14 121252" src="https://github.com/user-attachments/assets/1462559c-369b-4292-b6cd-d3f08f1a7666" />
 
