@@ -7,7 +7,7 @@ The people have answered the call. Demokratia is a full set of World of Warcraft
 
 <img width="416" height="627" alt="Screenshot 2025-10-14 140457" src="https://github.com/user-attachments/assets/683c5041-d7ca-4ac7-bc87-0bd91b57ef1a" />
 <img width="455" height="630" alt="Screenshot 2025-10-14 140445" src="https://github.com/user-attachments/assets/1dafcbfd-4f1c-4554-81de-12fd2135a5ff" />
-Adventurer facing a diffucult dungeon without and with the help of Demokratia
+Adventurer facing a difficult dungeon without and with the help of Demokratia
 
 ## Focus on Dungeons
 The Watcher is likely to succeed on creating passable UI experience for raids content. Dungeons however are so much more dynamic and diverse, and his lackeys are quite likely to fail. Hence the majority of effort in designing Demokratia has been put to features pertaining mostly to dungeons, whilst the design scales to raids as well.
