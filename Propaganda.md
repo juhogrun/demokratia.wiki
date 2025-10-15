@@ -3,7 +3,7 @@ The Watcher has declared war on the people and threatens to seize means of produ
 # Demokratia
 From [Ancient Greek](https://en.wikipedia.org/wiki/Ancient_Greek_language): δημοκρατία, dêmos 'people' and krátos 'rule'
 
-The people have answered the call. Demokratia is a full set of World of Warcraft UI modifications designed to make combat and interacting with enemies feel like a coherent system that also teaches the players what they should be doing. The educational design is completely missing in the default UI, which helps to create an environment where new players are completely lost, and even advanced players struggle to find out what is actually happening. 
+The people have answered the call. Demokratia is a full set of World of Warcraft UI modifications designed to make combat and interacting with enemies feel like a coherent system that also teaches the players what they should be doing. The educational design is completely missing in the default UI, which helps to create an environment where new players are completely lost, and even advanced players struggle to find out what is actually happening. Demokratia also helps groups of strangers to come together and have a chance of coordinating their interrupt and stop spells, something that is traditionally reserved to be coordinated in voice communications only.
 
 ## Focus on Dungeons
 The Watcher is likely to succeed on creating a passable UI experience for the raid content. Dungeons however are so much more dynamic and diverse, and his lackeys are quite likely to fail. Hence the majority of effort in designing Demokratia has been put to features pertaining mostly to dungeons, whilst the design scales to raids as well.
