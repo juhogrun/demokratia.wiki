@@ -77,6 +77,11 @@ Enemy spell icons can be shown on the side of the nameplate. These icons have mu
 
 The icons have two numbers on them. The bottom one shows the time to cast the spell when the mob is engaged. The top one shows the interval between casts after the first one. Having this information is really useful for skilled timing of pulls, where different enemies are pulled at different times, yet end up casting their spells at the same time. This does not need to be something only people with supernatural memory can achieve. Having this information in the game, shown in a neat manner does not take anything away from anyone. Skilled players are able to use this create amazing things, some will take note and learn to become more skilled, and maybe others will do nothing with the information and might even disable the display for cosmetic reasons.
 
+As the enemy enters combat, the spell icons are no longer reacting to mouse over hover (unless a specially assigned key is pressed) to avoid cluttering the UI with unnecessary tooltips. The large number starts counting down to zero, and when the mob casts the spell, the countdown starts again. Spells with no interval between casts time associated to them (the small top number on the icon) can just vanish from the nameplate.
+
+<img width="349" height="46" alt="image" src="https://github.com/user-attachments/assets/2c614527-70b6-4628-bac5-568ee77b02a9" />
+
+
 <img width="1303" height="770" alt="image" src="https://github.com/user-attachments/assets/fddc74d3-46c4-47a6-8374-e2de489cdda1" />
 
 <img width="1583" height="1218" alt="image" src="https://github.com/user-attachments/assets/683a350e-a688-47de-9e22-e7ff25f6afd7" />
