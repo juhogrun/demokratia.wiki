@@ -22,6 +22,7 @@ The default user interface shows pretty much no useful information, leaving the 
 
 To play high-end content, you obviously need a lot more than the default user interface provides. The players are resorting to plethora of different, separate solutions to overcome the challenges the game poses at them. This result of this is an user interface that is, quite frankly, an abomination you could not ship to paying customers.
 
+## The Solution
 <img width="1583" height="1218" alt="image" src="https://github.com/user-attachments/assets/683a350e-a688-47de-9e22-e7ff25f6afd7" />
 
 ***
