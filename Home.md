@@ -1,1 +1,1 @@
-Welcome to the demokratia wiki!
+[Propaganda](Propaganda)
