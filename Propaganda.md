@@ -3,7 +3,7 @@ The Watcher has declared war on the people and threatens to seize means of produ
 # Demokratia
 From [Ancient Greek](https://en.wikipedia.org/wiki/Ancient_Greek_language): δημοκρατία, dêmos 'people' and krátos 'rule'
 
-The people have answered the call. Demokratia is a full set of World of Warcraft UI modifications designed to make combat and interacting with enemies feel like a coherent system that also teaches the players what they should be doing. The educational design is completely missing in the default UI, which helps to create an environment where new players are completely lost, and even advanced players struggle to find out what is actually happening.
+The people have answered the call. Demokratia is a full set of World of Warcraft UI modifications designed to make combat and interacting with enemies feel like a coherent system that also teaches the players what they should be doing. The educational design is completely missing in the default UI, which helps to create an environment where new players are completely lost, and even advanced players struggle to find out what is actually happening. 
 
 ## Focus on Dungeons
 The Watcher is likely to succeed on creating a passable UI experience for the raid content. Dungeons however are so much more dynamic and diverse, and his lackeys are quite likely to fail. Hence the majority of effort in designing Demokratia has been put to features pertaining mostly to dungeons, whilst the design scales to raids as well.
@@ -14,7 +14,7 @@ The Watcher is likely to succeed on creating a passable UI experience for the ra
 An adventurer facing a difficult dungeon without and with the help of Demokratia
 
 ## Engineering is Important
-While a lot of combat related UI modifications tend to be designed to be constantly maintained by the author, this is not the case with Demokratia. Demokratia is designed to be as maintenance free as possible to show what can be done with engineering solutions instead of raw manpower. These engineering solutions could be very easily appropriated by the The Watcher, making the life of all the peoples of Azeroth a lot better.
+While a lot of combat related UI modifications tend to be designed to be constantly maintained by the author to fuel the donations, this is not the case with Demokratia. Demokratia is designed to be as maintenance free as possible to show what can be done with engineering solutions instead of raw manpower. These engineering solutions could be very easily appropriated by the The Watcher, making the life of all the peoples of Azeroth a lot better.
 
 ## License to Kill
 All of the work in Demokratia is licensed under GPLv3, so even if The Watcher sends assassins after the project, it will survive. Also, all the code is written by a single individual who is willing to dual license the code if necessary, so it can be integrated to commercial projects without releasing all the source code of the entire project.
