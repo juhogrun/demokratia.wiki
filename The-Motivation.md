@@ -18,6 +18,9 @@ The Adventure Guide, however, has no information about the enemies in the dungeo
 
 ## Analysis
 
+The default user interface show pretty much nothing, leaving the player totally stranded in the sea of game mechanics. A beginner has zero chance of understanding what is going on in an end game dungeon, or what they should or could do. The enemies are just a swarm of red name plates, and then you die to an ability you never knew existed or was targeted at you.
+
+To play high-end content, you obviously need a lot more than the default user interface provides.
 <img width="1583" height="1218" alt="image" src="https://github.com/user-attachments/assets/683a350e-a688-47de-9e22-e7ff25f6afd7" />
 
 ***
