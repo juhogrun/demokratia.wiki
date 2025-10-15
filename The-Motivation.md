@@ -38,12 +38,17 @@ First of all, let's start with the pull. To make informed decisions about it, on
 
 This is a natural state of affairs considering the game does not provide anything to help with the task of enemy identification, apart from their names and the "elite" insignia on certain mobs. However, that does not need to be the case. Let's identify things that matter when choosing the group of enemies to pull together:
 * Can the enemy be crowd-controlled using stuns and such?
-* In general, which spells does the enemy cast? (Interruptible or not.)
-* Does the enemy have interruptible spells and how many?
+* Which spells does the enemy cast? (Interruptible or not.)
+* Does the enemy have interruptible spells?
 * How often does the enemy cast the spells? How long until the first cast of the spells from the pull?
 
 It turn out all of these can be algorithmically determined, without any need for extra maintenance. 
 
+In general, lieutenant and boss enemies cannot be crowd-controlled. Thus identifying those and separating them from other enemies is enough to help the player identify which mobs can or cannot be crowd-controlled.
+
+The spells and the timing of those can be determined in run time and put into an database for future use. Alternatively, the game can use the values from its internal database to provide the same information. As Demokratia has no access to the game's internal database regarding these values, it uses the former approach.
+
+This information about enemies can then be presented on the nameplate:
 
 <img width="1583" height="1218" alt="image" src="https://github.com/user-attachments/assets/683a350e-a688-47de-9e22-e7ff25f6afd7" />
 
