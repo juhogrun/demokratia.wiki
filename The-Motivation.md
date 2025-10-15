@@ -51,7 +51,7 @@ The spells and the timing of those can be determined during run time and put int
 
 This information about the enemies can then be concisely presented on the nameplate.
 
-Nameplates of further away enemies can be faded out and/or made smaller. This is a standard feature of nameplate addons, including Plater.
+Nameplates of further away enemies can be faded out and/or made smaller.
 
 <img width="288" height="136" alt="Screenshot 2025-10-15 162158" src="https://github.com/user-attachments/assets/04dc2bea-04fe-4a16-bf87-454c9777c510" />
 
@@ -69,9 +69,11 @@ The nameplates can be coloured according to the enemy type:
 
 * <img width="166" height="30" alt="image" src="https://github.com/user-attachments/assets/5076bfee-a961-4f1b-b67f-4af8c9537478" /> Boss. Cannot be crowd-controlled. Engaging the boss in combat starts "a boss encounter."
 
-Notably, enemy being "elite" or not is not really important at all in dungeon setting. Most enemies are elites anyway. It is strictly a thing for outdoor content where "elite" signifies opponent higher in strength compared to other ones. Thus indicating the "elite" status is unnecessary clutter in the user interface in end-game content.
+Notably, enemy being "elite" or not is not really important at all in the dungeon setting. Most enemies are elites anyway. It is strictly a thing for outdoor content where "elite" signifies opponent higher in strength compared to other ones. Thus indicating the "elite" status is unnecessary clutter in the user interface in end-game content.
 
+Enemy spell icons can be shown on the side of the nameplate. This has dual purpose: Out of combat the spell icons act as the missing "Adventure Guide" for enemies. You can hover your mouse over the spells and check the tooltips for information about the spells. This helps beginners and advanced players alike, helping everybody understand what kind of enemies they are up against. This should reinforce learning the fact that enemies are not just random target dummies and instead are to be taken seriously and their abilities could and should be viewed as important part of the game that you should learn about. And when players die, they can then easily connect the dots between their death log, and the enemies and their spells in the dungeon. And if you are not interested in any of that, I guess you can just turn the spell icons off.
 
+<img width="264" height="43" alt="image" src="https://github.com/user-attachments/assets/ee8094b5-4e70-45f8-b3d6-f4c94c70f4dd" />
 
 
 <img width="1303" height="770" alt="image" src="https://github.com/user-attachments/assets/fddc74d3-46c4-47a6-8374-e2de489cdda1" />
