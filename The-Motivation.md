@@ -57,10 +57,22 @@ Nameplates of further away enemies can be faded out and/or made smaller. This is
 Nameplates of enemies not in combat with you can be further faded away to more easily identify what is already pulled and what is not.
 <img width="761" height="149" alt="image" src="https://github.com/user-attachments/assets/616d591e-ad6c-43f9-80af-731bc100f4d4" />
 
-The nameplate can be coloured according to the enemy type.
+The nameplates can be coloured according to the enemy type.
+
+Neutral. Crowd-controllable. Does not attack you unless you attack it first:
+
 <img width="180" height="28" alt="image" src="https://github.com/user-attachments/assets/ee5e97ec-b07b-4fe8-9c45-867ed676c427" />
+
+Normal. Crowd-controllable:
+
 <img width="182" height="36" alt="image" src="https://github.com/user-attachments/assets/86b75c24-4c9d-4a7d-b023-7299fb18ef4b" />
+
+Lieutenant. Cannot be crowd-controlled:
+
 <img width="165" height="35" alt="image" src="https://github.com/user-attachments/assets/55a8938e-7c01-4bfb-a065-333cb092e6ce" />
+
+Boss. Cannot be crowd-controlled. Engaging the boss in combat starts "a boss encounter:"
+
 <img width="166" height="30" alt="image" src="https://github.com/user-attachments/assets/5076bfee-a961-4f1b-b67f-4af8c9537478" />
 
 
