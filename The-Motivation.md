@@ -23,7 +23,7 @@ The default user interface shows pretty much no useful information, leaving the 
 To play high-end content, you obviously need a lot more than the default user interface provides. The players are resorting to plethora of different, separate solutions mashed together to overcome the challenges the game poses at them. The result of this is an user interface that is, quite frankly, an abomination you could not ship to paying customers.
 
 Combat in high-end dungeons primarily consists of
-* Gathering "the pull" of enemies based on their abilities and the group's capabilities to counteract them.
+* Gathering "the pull" of enemies based on their positions, abilities and the group's capabilities to counteract them.
 * Interrupting or stopping all spells to avoid the party getting killed. There are basically no interruptible spells that can be let through unless the target is prepared to press a defensive ability to soak it.
 * Doing damage to the enemies prioritizing either the highest health one, or the one that is so dangerous that it needs to die before it kills the group.
 * Healing the damage done to the party, reacting to the casts that slip through while also healing through the scripted mechanics.
@@ -37,6 +37,7 @@ Ideally the user interface should nudge the player towards doing these tasks cor
 First of all, let's start with the pull. To make informed decisions about it, one needs to know the capabilities of the enemies. Very often people use nameplate modifications which identify different mobs with different colours, but which really do not tell much about what the mobs actually do. Additionally, people just follow pre-planned routes downloaded from the internet, without really knowing why things are done as they are.
 
 This is a natural state of affairs considering the game does not provide anything to help with the task of enemy identification, apart from their names and the "elite" insignia on certain mobs. However, that does not need to be the case. Let's identify things that matter when choosing the group of enemies to pull together:
+* The positioning of enemy. (Judging the distances.)
 * Can the enemy be crowd-controlled using stuns and such?
 * Which spells does the enemy cast? (Interruptible or not.)
 * Does the enemy have interruptible spells?
@@ -46,9 +47,26 @@ It turn out all of these can be algorithmically determined, without any need for
 
 In general, lieutenant and boss enemies cannot be crowd-controlled. Thus identifying those and separating them from other enemies is enough to help the player identify which mobs can or cannot be crowd-controlled.
 
-The spells and the timing of those can be determined in run time and put into an database for future use. Alternatively, the game can use the values from its internal database to provide the same information. As Demokratia has no access to the game's internal database regarding these values, it uses the former approach.
+The spells and the timing of those can be determined during run time and put into an database for future use. Alternatively, the game can use the values from its internal database to provide the same information. As Demokratia has no access to the game's internal database regarding these values, it uses the former approach.
 
-This information about enemies can then be presented on the nameplate:
+This information about the enemies can then be concisely presented on the nameplate.
+
+Nameplates of further away enemies can be faded out and/or made smaller. This is a standard feature of nameplate addons, including Plater.
+<img width="288" height="136" alt="Screenshot 2025-10-15 162158" src="https://github.com/user-attachments/assets/04dc2bea-04fe-4a16-bf87-454c9777c510" />
+
+Nameplates of enemies not in combat with you can be further faded away to more easily identify what is already pulled and what is not.
+<img width="761" height="149" alt="image" src="https://github.com/user-attachments/assets/616d591e-ad6c-43f9-80af-731bc100f4d4" />
+
+The nameplate can be coloured according to the enemy type.
+<img width="180" height="28" alt="image" src="https://github.com/user-attachments/assets/ee5e97ec-b07b-4fe8-9c45-867ed676c427" />
+<img width="182" height="36" alt="image" src="https://github.com/user-attachments/assets/86b75c24-4c9d-4a7d-b023-7299fb18ef4b" />
+<img width="165" height="35" alt="image" src="https://github.com/user-attachments/assets/55a8938e-7c01-4bfb-a065-333cb092e6ce" />
+<img width="166" height="30" alt="image" src="https://github.com/user-attachments/assets/5076bfee-a961-4f1b-b67f-4af8c9537478" />
+
+
+
+
+<img width="1303" height="770" alt="image" src="https://github.com/user-attachments/assets/fddc74d3-46c4-47a6-8374-e2de489cdda1" />
 
 <img width="1583" height="1218" alt="image" src="https://github.com/user-attachments/assets/683a350e-a688-47de-9e22-e7ff25f6afd7" />
 
