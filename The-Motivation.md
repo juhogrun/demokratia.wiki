@@ -36,7 +36,7 @@ Ideally the user interface should nudge the player towards doing these tasks cor
 
 First of all, let's start with the pull. To make informed decisions about it, one needs to know the capabilities of the enemies. Very often people use nameplate modifications which identify different mobs with different colours, but which really do not tell much about what the mobs actually do. Additionally, people just follow pre-planned routes downloaded from the internet, without really knowing why things are done as they are.
 
-This is a natural state of affairs considering the game does not provide anything to help with the task of enemy identification, apart from their names and the "elite" insignia on certain mobs. However, that does not need to be the case. Let's identify things that matter when choosing the group of enemies to pull together:
+This is a natural state of affairs considering the game does not provide anything to help with the task of enemy identification, apart from their names and the "elite" insignia on certain enemies. However, that does not need to be the case. Let's identify things that matter when choosing the group of enemies to pull together:
 * The positioning of enemy. (Judging the distances.)
 * Can the enemy be crowd-controlled using stuns and such?
 * Which spells does the enemy cast? (Interruptible or not.)
@@ -52,28 +52,24 @@ The spells and the timing of those can be determined during run time and put int
 This information about the enemies can then be concisely presented on the nameplate.
 
 Nameplates of further away enemies can be faded out and/or made smaller. This is a standard feature of nameplate addons, including Plater.
+
 <img width="288" height="136" alt="Screenshot 2025-10-15 162158" src="https://github.com/user-attachments/assets/04dc2bea-04fe-4a16-bf87-454c9777c510" />
 
 Nameplates of enemies not in combat with you can be further faded away to more easily identify what is already pulled and what is not.
+
 <img width="761" height="149" alt="image" src="https://github.com/user-attachments/assets/616d591e-ad6c-43f9-80af-731bc100f4d4" />
 
-The nameplates can be coloured according to the enemy type.
+The nameplates can be coloured according to the enemy type:
 
-Neutral. Crowd-controllable. Does not attack you unless you attack it first:
+* <img width="180" height="28" alt="image" src="https://github.com/user-attachments/assets/ee5e97ec-b07b-4fe8-9c45-867ed676c427" /> Neutral. Crowd-controllable. Does not attack you unless you attack it first.
 
-<img width="180" height="28" alt="image" src="https://github.com/user-attachments/assets/ee5e97ec-b07b-4fe8-9c45-867ed676c427" />
+* <img width="182" height="36" alt="image" src="https://github.com/user-attachments/assets/86b75c24-4c9d-4a7d-b023-7299fb18ef4b" /> Normal. Crowd-controllable.
 
-Normal. Crowd-controllable:
+* <img width="165" height="35" alt="image" src="https://github.com/user-attachments/assets/55a8938e-7c01-4bfb-a065-333cb092e6ce" /> Lieutenant. Cannot be crowd-controlled.
 
-<img width="182" height="36" alt="image" src="https://github.com/user-attachments/assets/86b75c24-4c9d-4a7d-b023-7299fb18ef4b" />
+* <img width="166" height="30" alt="image" src="https://github.com/user-attachments/assets/5076bfee-a961-4f1b-b67f-4af8c9537478" /> Boss. Cannot be crowd-controlled. Engaging the boss in combat starts "a boss encounter."
 
-Lieutenant. Cannot be crowd-controlled:
-
-<img width="165" height="35" alt="image" src="https://github.com/user-attachments/assets/55a8938e-7c01-4bfb-a065-333cb092e6ce" />
-
-Boss. Cannot be crowd-controlled. Engaging the boss in combat starts "a boss encounter:"
-
-<img width="166" height="30" alt="image" src="https://github.com/user-attachments/assets/5076bfee-a961-4f1b-b67f-4af8c9537478" />
+Notably, enemy being "elite" or not is not really important at all in dungeon setting. Most enemies are elites anyway. It is strictly a thing for outdoor content where "elite" signifies opponent higher in strength compared to other ones. Thus indicating the "elite" status is unnecessary clutter in the user interface in end-game content.
 
 
 
