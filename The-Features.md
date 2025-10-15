@@ -1,6 +1,7 @@
 There is power in Demokratia. A lot of it. 
 
 This is the options menu for Demokratia WeakAura:
+
 <img width="241" height="1002" alt="Screenshot 2025-10-14 121252" src="https://github.com/user-attachments/assets/1462559c-369b-4292-b6cd-d3f08f1a7666" />
 
 ## The Components
