@@ -73,7 +73,7 @@ Notably, enemy being "elite" or not is not really important at all in the dungeo
 
 Enemy spell icons can be shown on the side of the nameplate. This has dual purpose: Out of combat the spell icons act as the missing "Adventure Guide" for enemies. You can hover your mouse over the spells and check the tooltips for information about the spells. This helps beginners and advanced players alike, helping everybody understand what kind of enemies they are up against. This should reinforce learning the fact that enemies are not just random target dummies and instead are to be taken seriously and their abilities could and should be viewed as important part of the game that you should learn about. And when players die, they can then easily connect the dots between their death log, and the enemies and their spells in the dungeon. And if you are not interested in any of that, I guess you can just turn the spell icons off.
 
-<img width="264" height="43" alt="image" src="https://github.com/user-attachments/assets/ee8094b5-4e70-45f8-b3d6-f4c94c70f4dd" />
+<img width="318" height="145" alt="Screenshot 2025-10-15 173310" src="https://github.com/user-attachments/assets/03ea6ecc-02f8-454e-86be-b59adb934baa" />
 
 
 <img width="1303" height="770" alt="image" src="https://github.com/user-attachments/assets/fddc74d3-46c4-47a6-8374-e2de489cdda1" />
