@@ -22,6 +22,16 @@ The default user interface shows pretty much no useful information, leaving the 
 
 To play high-end content, you obviously need a lot more than the default user interface provides. The players are resorting to plethora of different, separate solutions mashed together to overcome the challenges the game poses at them. The result of this is an user interface that is, quite frankly, an abomination you could not ship to paying customers.
 
+Combat in high-end dungeons primarily consists of
+* Gathering "the pull" of enemies based on their abilities and the group's capabilities to counteract them.
+* Interrupting or stopping all spells to avoid the party getting killed. There are basically no interruptible spells that can be let through unless the target is prepared to press a defensive ability to soak it.
+* Doing damage to the enemies prioritizing either the highest health one, or the one that is so dangerous that it needs to die before it kills the group.
+* Healing the damage done to the party, reacting to the casts that slip through while also healing through the scripted mechanics.
+* Using defensives to live through the casts that slip through as well as the scripted mechanics. Also giving external defensives to those who need it.
+* Dispelling the party and the enemies.
+
+Ideally the user interface should nudge the player towards doing these tasks correctly. 
+
 ## The Solution
 <img width="1583" height="1218" alt="image" src="https://github.com/user-attachments/assets/683a350e-a688-47de-9e22-e7ff25f6afd7" />
 
