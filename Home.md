@@ -1,1 +1,1 @@
-[Propaganda](Propaganda)
+Onwards to [Propaganda](Propaganda)!
