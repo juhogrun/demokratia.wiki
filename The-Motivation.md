@@ -43,7 +43,7 @@ This is a natural state of affairs considering the game does not provide anythin
 * Does the enemy have interruptible spells?
 * How often does the enemy cast the spells? How long until the first cast of the spells from the pull?
 
-It turn out all of these can be algorithmically determined, without any need for extra maintenance. 
+It turn out all of these can be algorithmically determined and information about them added to the user interface, without any need for extra maintenance. 
 
 In general, lieutenant and boss enemies cannot be crowd-controlled. Thus identifying those and separating them from other enemies is enough to help the player identify which mobs can or cannot be crowd-controlled.
 
