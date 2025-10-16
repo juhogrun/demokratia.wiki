@@ -81,7 +81,7 @@ As the enemy enters combat, the spell icons are no longer reacting to mouse over
 
 <img width="349" height="46" alt="image" src="https://github.com/user-attachments/assets/2c614527-70b6-4628-bac5-568ee77b02a9" />
 
-In boss encounters the boss mod, either one internal to the game or an addon, can take over the timers and show only timers deemed appropriate for the design or the needs of the players. Demokratia can distribute boss mod spell timers on the according boss enemies as long as the boss mod uses correct spell identifiers for the timers.
+In boss encounters the boss mod, either one internal to the game or an addon, can take over the timers and show only timers deemed appropriate for the design or the needs of the players. Demokratia can distribute boss mod spell timers to the according boss enemies' nameplates as long as the boss mod uses correct spell identifiers for the timers.
 
 <img width="1303" height="770" alt="image" src="https://github.com/user-attachments/assets/fddc74d3-46c4-47a6-8374-e2de489cdda1" />
 
