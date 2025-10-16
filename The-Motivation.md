@@ -34,6 +34,8 @@ Ideally the user interface should nudge the player towards doing these tasks cor
 
 ## The Solution
 
+### The Pull
+
 First of all, let's start with the pull. To make informed decisions about it, one needs to know the capabilities of the enemies. Very often people use nameplate modifications which identify different mobs with different colours, but which really do not tell much about what the mobs actually do. Additionally, people just follow pre-planned routes downloaded from the internet, without really knowing why things are done as they are.
 
 This is a natural state of affairs considering the game does not provide anything to help with the task of enemy identification, apart from their names and the "elite" insignia on certain enemies. However, that does not need to be the case. Let's identify things that matter when choosing the group of enemies to pull together:
