@@ -47,13 +47,13 @@ This is a natural state of affairs considering the game does not provide anythin
 
 It turn out all of these can be algorithmically determined and information about them added to the user interface, without any need for extra maintenance. 
 
-In general, lieutenant and boss enemies cannot be crowd-controlled. Thus identifying those and separating them from other enemies is enough to help the player identify which mobs can or cannot be crowd-controlled.
+In general, lieutenant and boss enemies cannot be crowd-controlled. Thus identifying those and separating them from other enemies is enough to help the player identify which enemies can or cannot be crowd-controlled.
 
 The spells and the timing of those can be determined during run time and put into an database for future use. Alternatively, the game can use the values from its internal database to provide the same information. As Demokratia has no access to the game's internal database regarding these values, it uses the former approach.
 
 This information about the enemies can then be concisely presented on the nameplate.
 
-The nameplates can be coloured according to the enemy type:
+The nameplates can be coloured according to the enemy "rank":
 
 * <img width="180" height="28" alt="image" src="https://github.com/user-attachments/assets/ee5e97ec-b07b-4fe8-9c45-867ed676c427" /> Neutral. Crowd-controllable. Does not attack you unless you attack it first.
 
@@ -82,7 +82,7 @@ Enemies casting interruptible spells have an indicator attached to their namepla
 <img width="271" height="43" alt="image" src="https://github.com/user-attachments/assets/49dd6702-b4bc-4965-9f58-9a19350725c5" />
 <img width="261" height="39" alt="image" src="https://github.com/user-attachments/assets/61d3ddbf-b707-492c-914d-3e916f766d5d" />
 
-Having this information in the game is something that helps beginners and advanced players alike. Players should be interrupting spells, and seeing the indicator lets them know that task is about to be realized. Traditionally players have been using nameplate mods to colour casters differently, based on manual and arbitrary correlation between enemy type identification and different colours. The algorithmic solution that Demokratia uses can replace that completely, while also doing the colouring consistently, reinforcing learning.
+Having this information in the game is something that helps beginners and advanced players alike. Players should be interrupting spells, and seeing the indicator lets them know that task is about to be realized. Traditionally players have been using nameplate mods to colour casters differently, based on manual and arbitrary correlation between enemy type identification and different colours. The algorithmic solution that Demokratia uses can replace that completely, while also doing the colouring consistently, reinforcing learning. Having a separate indicator instead of colouring the entire nameplate also allows the nameplate colour remain consistent, based solely on the enemy "rank". These attributes are orthogonal, and so should their indicators.
 
 Nameplates of further away enemies can be faded out and/or made smaller.
 
