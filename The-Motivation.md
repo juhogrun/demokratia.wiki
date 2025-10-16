@@ -65,6 +65,14 @@ The nameplates can be coloured according to the enemy "rank":
 
 Notably, enemy being "elite" or not is not really important at all in the dungeon setting. Most enemies are elites anyway. It is strictly a thing for outdoor content where "elite" signifies opponent higher in strength compared to other ones. Thus indicating the "elite" status is unnecessary clutter in the user interface in end-game content.
 
+Nameplates of further away enemies can be faded out and/or made smaller.
+
+<img width="288" height="136" alt="Screenshot 2025-10-15 162158" src="https://github.com/user-attachments/assets/04dc2bea-04fe-4a16-bf87-454c9777c510" />
+
+Nameplates of enemies not in combat with you can be further faded away to more easily identify what is already pulled and what is not.
+
+<img width="761" height="149" alt="image" src="https://github.com/user-attachments/assets/616d591e-ad6c-43f9-80af-731bc100f4d4" />
+
 Enemy spell icons can be shown on the side of the nameplate. These icons have multiple purposes: Out of combat the spell icons act as the missing "Adventure Guide" for enemies. You can hover your mouse over the spells and check the tooltips for information about the spells. This helps beginners and advanced players alike, helping everybody understand what kind of enemies they are up against. This should reinforce learning the fact that enemies are not just random target dummies and instead are to be taken seriously and their abilities could and should be viewed as important part of the game that you should learn about. The icons appear on all mobs in the outdoors too, starting the learning process early on in the gaming career. And when players die, they can then easily connect the dots between their death log, and the enemies and their spells in the dungeon. And if you are not interested in any of that, I guess you can just turn the spell icons off.
 
 <img width="318" height="145" alt="Screenshot 2025-10-15 173310" src="https://github.com/user-attachments/assets/03ea6ecc-02f8-454e-86be-b59adb934baa" />
@@ -85,14 +93,6 @@ Enemies casting interruptible spells have an indicator attached to their namepla
 <img width="261" height="39" alt="image" src="https://github.com/user-attachments/assets/61d3ddbf-b707-492c-914d-3e916f766d5d" />
 
 Having this information in the game is something that helps beginners and advanced players alike. Players should be interrupting spells, and seeing the indicator lets them know that this task is about to be realized. Players should also know and learn that not every caster enemy is the same, some require more interrupt, others less. This learning should and could start early on, instead of when players are absolutely forced to learn it in the highest end content possible. Having this indicator is a subtle yet effective way to achieve all of that. Traditionally players have been using nameplate mods to colour casters differently, based on manual and arbitrary correlation between enemy type identification and different colours. The algorithmic solution that Demokratia uses can replace that completely, while also doing the colouring consistently, reinforcing learning. Having a separate indicator instead of colouring the entire nameplate also allows the nameplate colour remain consistent, based solely on the enemy "rank". These attributes are orthogonal, and so should their indicators.
-
-Nameplates of further away enemies can be faded out and/or made smaller.
-
-<img width="288" height="136" alt="Screenshot 2025-10-15 162158" src="https://github.com/user-attachments/assets/04dc2bea-04fe-4a16-bf87-454c9777c510" />
-
-Nameplates of enemies not in combat with you can be further faded away to more easily identify what is already pulled and what is not.
-
-<img width="761" height="149" alt="image" src="https://github.com/user-attachments/assets/616d591e-ad6c-43f9-80af-731bc100f4d4" />
 
 ## The Interrupts
 
