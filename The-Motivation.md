@@ -112,7 +112,7 @@ Then there is the problem of who should be focusing a particular target when mul
 
 This is where Demokratia steps in and extends its helping hand.
 
-Demokratia teaches and reinforces the gameplay pattern of setting focus on the interrupt target, guiding players of all skill levels to play the game in an uniform way that even the professional gamers can agree on. When a player assigned an interrupt target, they get an audible alert and a nameplate is highlighted for them to see:
+Demokratia teaches and reinforces the gameplay pattern of setting focus on the interrupt target, guiding players of all skill levels to play the game in an uniform way that even the professional gamers can agree on. When a player is assigned an interrupt target, they get an audible alert and a nameplate is highlighted for them to see:
 
 <img width="197" height="53" alt="image" src="https://github.com/user-attachments/assets/25ccea85-dd99-43ba-a46e-69e8f7f8f05a" />
 <img width="227" height="52" alt="image" src="https://github.com/user-attachments/assets/67d5d37f-5244-4168-8fa7-de88468d7e11" />
