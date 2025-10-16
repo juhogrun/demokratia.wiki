@@ -39,11 +39,11 @@ Ideally the user interface should nudge the player towards doing these tasks cor
 First of all, let's start with the pull. To make informed decisions about it, one needs to know the capabilities of the enemies. Very often people use nameplate modifications which identify different mobs with different colours, but which really do not tell much about what the mobs actually do. Additionally, people just follow pre-planned routes downloaded from the internet, without really knowing why things are done as they are.
 
 This is a natural state of affairs considering the game does not provide anything to help with the task of enemy identification, apart from their names and the "elite" insignia on certain enemies. However, that does not need to be the case. Let's identify things that matter when choosing the group of enemies to pull together:
-* The positioning of enemy. (Judging the distances.)
 * Can the enemy be crowd-controlled using stuns and such?
 * Which spells does the enemy cast? (Interruptible or not.)
-* Does the enemy have interruptible spells?
 * How often does the enemy cast the spells? How long until the first cast of the spells from the pull?
+* Does the enemy have interruptible spells?
+* The positioning of the enemy. (Judging the distances.)
 
 It turn out all of these can be algorithmically determined and information about them added to the user interface, without any need for extra maintenance. 
 
@@ -52,14 +52,6 @@ In general, lieutenant and boss enemies cannot be crowd-controlled. Thus identif
 The spells and the timing of those can be determined during run time and put into an database for future use. Alternatively, the game can use the values from its internal database to provide the same information. As Demokratia has no access to the game's internal database regarding these values, it uses the former approach.
 
 This information about the enemies can then be concisely presented on the nameplate.
-
-Nameplates of further away enemies can be faded out and/or made smaller.
-
-<img width="288" height="136" alt="Screenshot 2025-10-15 162158" src="https://github.com/user-attachments/assets/04dc2bea-04fe-4a16-bf87-454c9777c510" />
-
-Nameplates of enemies not in combat with you can be further faded away to more easily identify what is already pulled and what is not.
-
-<img width="761" height="149" alt="image" src="https://github.com/user-attachments/assets/616d591e-ad6c-43f9-80af-731bc100f4d4" />
 
 The nameplates can be coloured according to the enemy type:
 
@@ -84,6 +76,16 @@ As the enemy enters combat, the spell icons are no longer reacting to mouse over
 <img width="349" height="46" alt="image" src="https://github.com/user-attachments/assets/2c614527-70b6-4628-bac5-568ee77b02a9" />
 
 In boss encounters the boss mod, either one internal to the game or an addon, can take over the timers and show only timers deemed appropriate for the design or the needs of the players. Demokratia can distribute boss mod spell timers to the according boss enemies' nameplates as long as the boss mod uses correct spell identifiers for the timers.
+
+Nameplates of further away enemies can be faded out and/or made smaller.
+
+<img width="288" height="136" alt="Screenshot 2025-10-15 162158" src="https://github.com/user-attachments/assets/04dc2bea-04fe-4a16-bf87-454c9777c510" />
+
+Nameplates of enemies not in combat with you can be further faded away to more easily identify what is already pulled and what is not.
+
+<img width="761" height="149" alt="image" src="https://github.com/user-attachments/assets/616d591e-ad6c-43f9-80af-731bc100f4d4" />
+
+***
 
 <img width="1303" height="770" alt="image" src="https://github.com/user-attachments/assets/fddc74d3-46c4-47a6-8374-e2de489cdda1" />
 
