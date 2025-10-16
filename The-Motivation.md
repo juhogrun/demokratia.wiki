@@ -94,7 +94,7 @@ Enemies casting interruptible spells have an indicator attached to their namepla
 
 Having this information in the game is something that helps beginners and advanced players alike. Players should be interrupting spells, and seeing the indicator lets them know that this task is about to be realized. Players should also know and learn that not every caster enemy is the same, some require more interrupt, others less. This learning should and could start early on, instead of when players are absolutely forced to learn it in the highest end content possible. Having this indicator is a subtle yet effective way to achieve all of that. Traditionally players have been using nameplate mods to colour casters differently, based on manual and arbitrary correlation between enemy type identification and different colours. The algorithmic solution that Demokratia uses can replace that completely, while also doing the colouring consistently, reinforcing learning. Having a separate indicator instead of colouring the entire nameplate also allows the nameplate colour remain consistent, based solely on the enemy "rank". These attributes are orthogonal, and so should their indicators.
 
-## The Interrupts and Stops
+### The Interrupts and Stops
 
 ***
 
