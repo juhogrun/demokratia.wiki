@@ -106,7 +106,7 @@ When multiple players need to interrupt the same enemy, there is an obvious prob
 <img width="174" height="39" alt="image" src="https://github.com/user-attachments/assets/50d771df-ad5a-40fd-ba25-2af420bbfdf0" />
 <img width="170" height="37" alt="image" src="https://github.com/user-attachments/assets/d865b4a9-c17d-42c0-961d-31b547adaedd" />
 
-A portion of the indicator is also coloured to show how many interrupters are already focusing the target, compared to how many are allegedly needed. This design helps people understand that they should be focusing the targets, as it has a direct impact on the nameplates.
+The number on the left side of the coloured indicator tells how many players are focusing the enemy. A portion of the indicator is also coloured to show how many interrupters are already focusing the target, compared to how many are allegedly needed. This design helps people understand that they should be focusing the targets, as it has a direct impact on the nameplates.
 
 Then there is the problem of who should be focusing a particular target when multiple interrupts are needed.
 
