@@ -78,7 +78,9 @@ As the enemy enters combat, the spell icons are no longer reacting to mouse over
 In boss encounters the boss mod, either one internal to the game or an addon, can take over the timers and show only timers deemed appropriate for the design or the needs of the players. Demokratia can distribute boss mod spell timers to the according boss enemies' nameplates as long as the boss mod uses correct spell identifiers for the timers.
 
 Enemies casting interruptible spells have an indicator attached to their nameplate, coloured based on approximately how many players are needed to keep it from casting using interrupts. The number on the right side of the coloured indicator tells how many players are expected to be interrupting the enemy:
+
 <img width="271" height="43" alt="image" src="https://github.com/user-attachments/assets/49dd6702-b4bc-4965-9f58-9a19350725c5" />
+<img width="261" height="39" alt="image" src="https://github.com/user-attachments/assets/61d3ddbf-b707-492c-914d-3e916f766d5d" />
 
 Having this information in the game is something that helps beginners and advanced players alike. Players should be interrupting spells, and seeing the indicator lets them know that task is about to be realized. Traditionally players have been using nameplate mods to colour casters differently, based on manual and arbitrary correlation between enemy type identification and different colours. The algorithmic solution that Demokratia uses can replace that completely, while also doing the colouring consistently, reinforcing learning.
 
