@@ -25,10 +25,10 @@ To play high-end content, you obviously need a lot more than the default user in
 Combat in high-end dungeons primarily consists of
 * Gathering "the pull" of enemies based on their positions, abilities and the group's capabilities to counteract them.
 * Interrupting or stopping all spells to avoid the party getting killed. There are basically no interruptible spells that can be let through unless the target is prepared to press a defensive ability to soak it.
-* Doing damage to the enemies prioritizing either the highest health one, or the one that is so dangerous that it needs to die before it kills the group.
-* Healing the damage done to the party, reacting to the casts that slip through while also healing through the scripted mechanics.
-* Using defensives to live through the casts that slip through as well as the scripted mechanics. Also giving external defensives to those who need it.
 * Dispelling the party and the enemies.
+* Using defensives to live through the casts that slip through as well as the scripted mechanics. Also giving external defensives to those who need it.
+* Healing the damage done to the party, reacting to the casts that slip through while also healing through the scripted mechanics.
+* Doing damage to the enemies prioritizing either the highest health one, or the one that is so dangerous that it needs to die before it kills the group.
 
 Ideally the user interface should nudge the player towards doing these tasks correctly. 
 
