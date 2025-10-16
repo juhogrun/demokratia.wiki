@@ -96,6 +96,10 @@ Having this information in the game is something that helps beginners and advanc
 
 ### The Interrupts and Stops
 
+When engaged in combat with the enemies, they will start casting their spells. These spells cannot be allowed to be cast, so they need to be interrupted or stopped. The general approach to handling this is assigning markers to players, who then apply their marker to the enemy they choose to interrupt. Or the leader or the tank applies markers to the enemies, and other party members interrupt the enemy that have their marker. When all interrupts are spent, the mobs are silenced, if available, and then stopped time after time (or vice versa) until the interrupts are out of cooldown again. Sometimes there are enemies that need to be stopped regardless of the status of the interrupts.
+
+Building on top of previously introduced indicators we can 
+
 ***
 
 <img width="1303" height="770" alt="image" src="https://github.com/user-attachments/assets/fddc74d3-46c4-47a6-8374-e2de489cdda1" />
