@@ -96,7 +96,7 @@ Having this information in the game is something that helps beginners and advanc
 
 ### The Interrupts and Stops
 
-When engaged in combat with the enemies, they will start casting their spells. These spells cannot be allowed to be cast, so they need to be interrupted or stopped. The general approach to handling this is assigning markers to players, who then apply their marker to the enemy they choose to interrupt. Or the leader or the tank applies markers to the enemies, and other party members interrupt the enemy that have their marker. Demokratia has options to match both of these playstyle. It matches players with markers, and can apply markers to enemies that are identified as casters, or players can mark enemies on their own.
+When engaged in combat with the enemies, they will start casting their spells. These spells cannot be allowed to be cast, so they need to be interrupted or stopped. The general approach to handling this is assigning markers to players, who then apply their marker to the enemy they choose to interrupt. Or the leader or the tank applies markers to the enemies, and the other party members interrupt the enemies that have their markers. Demokratia has options to match both of these playstyles. It matches players with markers, and can apply markers to enemies that are identified as casters, or players can mark enemies on their own, using the marker Demokratia assigned to them.
 
 When all interrupts are spent, the mobs are silenced, if available, and then stopped time after time (or vice versa) until the interrupts are out of cooldown again. Sometimes there are enemies that need to be stopped regardless of the status of the interrupts.
 
