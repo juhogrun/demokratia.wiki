@@ -117,7 +117,7 @@ Demokratia teaches and reinforces the gameplay pattern of setting focus on the i
 <img width="197" height="53" alt="image" src="https://github.com/user-attachments/assets/25ccea85-dd99-43ba-a46e-69e8f7f8f05a" />
 <img width="227" height="52" alt="image" src="https://github.com/user-attachments/assets/67d5d37f-5244-4168-8fa7-de88468d7e11" />
 
-The highlight is removed when the player actually focuses the target. Demokratia can assign interrupt targets for all players in the group.
+The highlight is removed when the player actually focuses the target. Demokratia can assign interrupt targets for all players in the group, trying to match the amount of interrupts needed for each enemy.
 
 When multiple players focus the same target, Demokratia will create a schedule of interrupt spells to use on the target. When the player is next in line to use his interrupt, Demokratia tells so. When the focus target is casting and the player is expected to use his interrupt spell, Demokratia tells so. In addition to audible alerts, there is a set of icons that the player can check to verify the current situation with the interrupt schedule:
 
