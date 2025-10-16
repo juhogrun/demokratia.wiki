@@ -77,7 +77,7 @@ As the enemy enters combat, the spell icons are no longer reacting to mouse over
 
 In boss encounters the boss mod, either one internal to the game or an addon, can take over the timers and show only timers deemed appropriate for the design or the needs of the players. Demokratia can distribute boss mod spell timers to the according boss enemies' nameplates as long as the boss mod uses correct spell identifiers for the timers.
 
-<img width="1860" height="423" alt="image" src="https://github.com/user-attachments/assets/0bd010fc-989a-4ba3-9a18-2d12453b2202" />
+<img width="930" height="212" alt="image" src="https://github.com/user-attachments/assets/0bd010fc-989a-4ba3-9a18-2d12453b2202" />
 
 Enemies casting interruptible spells have an indicator attached to their nameplate, coloured based on approximately how many players are needed to keep it from casting using interrupts. The number on the right side of the coloured indicator tells how many players are expected to be interrupting the enemy:
 
