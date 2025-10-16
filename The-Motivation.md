@@ -131,13 +131,13 @@ These features will help beginners and advanced players alike. But Demokratia wi
 
 When all interrupts are spent, the mobs are silenced, if available, and then stopped time after time (or vice versa) until the interrupts are out of cooldown again. Sometimes there are enemies that need to be stopped regardless of the status of the interrupts. Regardless, these stops should not be overlapped or it can lead to a disaster similar to one caused by missing an interrupt or two. Again, players can agree on a convention on how to use the stop spells, and the few coordinated groups that exists will do this, using addons and the cooldowns lists they provide as help.
 
-Building on top of the previously introduced indicators, Demokratia can obviously schedule silences as well:
+Building on top of the previously introduced indicators, Demokratia can obviously schedule silences as well.
 
-<img width="125" height="172" alt="image" src="https://github.com/user-attachments/assets/bcdde290-2be1-41b8-a8b4-f242744ef266" />
 <img width="123" height="181" alt="image" src="https://github.com/user-attachments/assets/657f9d18-1999-4398-aaa2-7491c1f59ff8" />
-Silence is scheduled to be used only after all the interrupts in the group are on cooldown.
 
 And stops:
+
+<img width="118" height="174" alt="image" src="https://github.com/user-attachments/assets/b2e69d3e-346f-4f60-a4c9-68226501ffa6" />
 
 ***
 
