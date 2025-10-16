@@ -112,16 +112,18 @@ Then there is the problem of who should be focusing a particular target when mul
 
 This is where Demokratia steps in and extends its helping hand.
 
-When multiple players focus the same target, Demokratia will create a schedule of interrupt spells to use on the target. When the player is next in line to use his interrupt, Demokratia tells so. When the focus target is casting and the player is next in line to use his spell, Demokratia tells so. Demokratia can schedule all interrupts for all focused targets in the pull. This will help beginners and advanced players alike. But Demokratia will not focus the target automatically, or move in position to interrupt, or actually perform the interrupt. Even with Demokratia the player is able to not focus any enemy, waste his interrupt on wrong target, use it at the wrong time, or just forget to use it. The player is still in control and needs to play well. Players need to be doing correct things, things that a beginner could not even imagine they need to think about. But with Demokratia, maybe they can learn that they need to interrupt, learn to coordinate their interrupts, and possibly overcome the forever problematic issue of co-operating with their fellow humans.
-
-Demokratia teaches and reinforces the gameplay pattern of setting focus on the interrupt target, guiding the players of all skill levels to play the game in an uniform way that even the professional gamers can agree on. When a player assigned an interrupt target, they get an audible alert and a nameplate is highlighted for them to see:
+Demokratia teaches and reinforces the gameplay pattern of setting focus on the interrupt target, guiding players of all skill levels to play the game in an uniform way that even the professional gamers can agree on. When a player assigned an interrupt target, they get an audible alert and a nameplate is highlighted for them to see:
 
 <img width="197" height="53" alt="image" src="https://github.com/user-attachments/assets/25ccea85-dd99-43ba-a46e-69e8f7f8f05a" />
 <img width="227" height="52" alt="image" src="https://github.com/user-attachments/assets/67d5d37f-5244-4168-8fa7-de88468d7e11" />
 
-The highlight is removed when the player actually focuses the target.
+The highlight is removed when the player actually focuses the target. Demokratia can assign interrupt targets for all players in the group.
 
+When multiple players focus the same target, Demokratia will create a schedule of interrupt spells to use on the target. When the player is next in line to use his interrupt, Demokratia tells so. When the focus target is casting and the player is expected to use his interrupt spell, Demokratia tells so. 
 
+These features will help beginners and advanced players alike. But Demokratia will not focus the target automatically, or move in position to interrupt, or actually perform the interrupt. Even with Demokratia the player is able to not focus target any enemy, waste his interrupt on wrong target, use it at the wrong time, or just forget to use it. The player is still in control and needs to play well. Players need to be doing correct things, things that a beginner could not even imagine they need to think about. But with Demokratia, maybe they can learn that they need to interrupt, learn to coordinate their interrupts, and possibly overcome the forever problematic issue of co-operating with their fellow humans. Demokratia will not turn bad players into competitive players overnight, but it will guide them on the path to become one by teaching gameplay similar to them.
+
+Demokratia can schedule all interrupts for all focused targets in the pull.
 
 When all interrupts are spent, the mobs are silenced, if available, and then stopped time after time (or vice versa) until the interrupts are out of cooldown again. Sometimes there are enemies that need to be stopped regardless of the status of the interrupts.
 
