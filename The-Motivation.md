@@ -94,7 +94,7 @@ Nameplates of enemies not in combat with you can be further faded away to more e
 
 <img width="761" height="149" alt="image" src="https://github.com/user-attachments/assets/616d591e-ad6c-43f9-80af-731bc100f4d4" />
 
-** The Interrupts
+## The Interrupts
 
 ***
 
