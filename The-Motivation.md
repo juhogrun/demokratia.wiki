@@ -96,7 +96,12 @@ Having this information in the game is something that helps beginners and advanc
 
 ### The Interrupts and Stops
 
-When engaged in combat with the enemies, they will start casting their spells. These spells cannot be allowed to be cast, so they need to be interrupted or stopped. The general approach to handling this is assigning markers to players, who then apply their marker to the enemy they choose to interrupt. Or the leader or the tank applies markers to the enemies, and the other party members interrupt the enemies that have their markers. Demokratia has options to match both of these playstyles. It matches players the with markers, and leader can automatically apply markers to enemies that are identified as casters, or players can mark enemies on their own, automatically using the marker Demokratia assigned to them.
+When engaged in combat with the enemies, they will start casting their spells. These spells cannot be allowed to be cast, so they need to be interrupted or stopped. The general approach to handling this is assigning markers to party members, who then apply their marker to the enemy they choose to interrupt. Or the leader or the tank applies markers to the enemies, and the party members interrupt the enemies that have their markers. Demokratia has options to match both of these playstyles. It matches players the with markers, and the leader can automatically apply markers to enemies that are identified as casters, or the party members can mark enemies on their own, automatically using the marker Demokratia assigned to them. In both playstyles players assign the marked target as their focus target, and often interrupt the target even without looking based on sound cues.
+
+When multiple players need to interrupt the same enemy, there is an obvious problem: the enemy can have only one marker assigned to it. First of all, let's tackle the problem of how to know how many players are already focusing the particular enemy. We add a feature to the "interruptable spells" indicator on top of the nameplate, and show how many players are focusing the target:
+
+<img width="254" height="61" alt="image" src="https://github.com/user-attachments/assets/53eeadf9-9cac-49ef-9fe5-a4a352424288" />
+<img width="250" height="60" alt="image" src="https://github.com/user-attachments/assets/2aecc514-232f-4577-b8bd-7b1f4d7425e8" />
 
 When all interrupts are spent, the mobs are silenced, if available, and then stopped time after time (or vice versa) until the interrupts are out of cooldown again. Sometimes there are enemies that need to be stopped regardless of the status of the interrupts.
 
