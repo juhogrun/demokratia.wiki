@@ -123,6 +123,7 @@ When multiple players focus the same target, Demokratia will create a schedule o
 
 <img width="115" height="170" alt="image" src="https://github.com/user-attachments/assets/747d349d-5a06-4917-9f04-aea5495e428d" />
 <img width="115" height="170" alt="image" src="https://github.com/user-attachments/assets/2b216fdb-4e30-47fb-9e12-94cdccddad99" />
+<img width="120" height="180" alt="image" src="https://github.com/user-attachments/assets/4efb553e-90f8-4783-9277-f14b9060fe49" />
 <img width="122" height="178" alt="image" src="https://github.com/user-attachments/assets/0e82b482-bc9e-4fa7-b30d-fe5c97580c94" />
 
 These features will help beginners and advanced players alike. But Demokratia will not focus the target automatically, or move in position to interrupt, or actually perform the interrupt. Even with Demokratia the player is able to not focus target any enemy, waste his interrupt on wrong target, use it at the wrong time, or just forget to use it. The player is still in control and needs to play well. Players need to be doing correct things, things that a beginner could not even imagine they need to think about. With Demokratia they could learn that they need to interrupt, learn to coordinate their interrupts, and possibly overcome the forever problematic issue of co-operating with their fellow humans. Demokratia will guide them on path to becoming better players.
