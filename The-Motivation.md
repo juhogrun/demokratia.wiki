@@ -153,7 +153,6 @@ Dispellable buffs on enemies should be emphasized and the tooltip should be visi
 
 <img width="490" height="251" alt="image" src="https://github.com/user-attachments/assets/8f62cfac-4c6f-4b42-a83b-4d8583bffc16" />
 
-
 Important debuffs applied by the player should appear on the same fixed positions so that it is easy to see at glance if a debuff needs to be (re)applied:
 
 <img width="246" height="46" alt="image" src="https://github.com/user-attachments/assets/7a85a46f-5f43-42d9-a021-145ac72cec87" />
