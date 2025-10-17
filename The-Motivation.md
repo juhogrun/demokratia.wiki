@@ -157,6 +157,7 @@ Hence the nameplates should generally grow only sideways when showing and hiding
 
 <img width="132" height="288" alt="image" src="https://github.com/user-attachments/assets/4f97ee14-2243-4143-bf26-4fedf493dd67" />
 
+In Demokratia design, this is achieved by placing all the enemy buffs on the right side, player applied debuffs over the bottom half of the healthbar portion of the nameplate, and the cast bar over the enemy name, on top half of the healthbar portion of the nameplate.
 
 Dispellable buffs on enemies should be emphasized and the tooltip should be visible on mouse over hover, for educational purposes.
 
