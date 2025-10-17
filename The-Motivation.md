@@ -153,11 +153,11 @@ When the nameplates are stacked on the screen, any dynamic size increase on the 
 
 <img width="131" height="250" alt="image" src="https://github.com/user-attachments/assets/5196da9e-399f-401a-8354-0113031ec10b" />
 
-Hence the nameplates should generally grow only sideways when showing and hiding indicators during combat. 
+Hence the nameplates should generally grow only sideways when showing and hiding indicators during combat.
 
 <img width="132" height="288" alt="image" src="https://github.com/user-attachments/assets/4f97ee14-2243-4143-bf26-4fedf493dd67" />
 
-In Demokratia design, this is achieved by placing all the enemy buffs on the right side, player applied debuffs over the bottom half of the healthbar portion of the nameplate, and the cast bar over the enemy name, on top half of the healthbar portion of the nameplate. Target marker and enemy spell icons are anchored the left side of the nameplate.
+In Demokratia design, this is achieved by placing all the enemy buffs on the right side, player applied debuffs over the bottom half of the healthbar portion of the nameplate, and the cast bar over the enemy name, on top half of the healthbar portion of the nameplate. Target marker and enemy spell icons are anchored the left side of the nameplate. Obviously nameplates in movement might still overlap, but that cannot be helped.
 
 Dispellable buffs on enemies should be emphasized and the tooltip should be visible on mouse over hover, for educational purposes.
 
