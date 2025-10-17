@@ -145,11 +145,13 @@ Currently active silences and stops are shown on top of the respective indicator
 
 Overall, the interrupt assignment, and the interrupt, silence and stop sequencing are similar in spirit to the new Assisted Highlight feature. It provides directions on what to do, but does not do it for you. Players wanting to achieve peak performance still cannot rely on Assisted Highlight, and the same goes for the these features of Demokratia. Competitive style pulls featuring complex crowd control will still require human touch to orchestrate it all, as they should.
 
-### Dispels
+### Overall design of the enemy nameplate
+
+The nameplates should be designed to be easy to view on their own, and while a dozen of them is on the screen at the same time. At the same time, they should be showing the relevant information the player needs to effectively fight the enemy.
 
 Dispellable buffs on enemies should be emphasized and the tooltip should be visible on mouse over hover, for educational purposes.
 
-<img width="445" height="240" alt="image" src="https://github.com/user-attachments/assets/bee3dccb-0238-490e-af7e-a57fd2b28cba" />
+<img width="490" height="251" alt="image" src="https://github.com/user-attachments/assets/8f62cfac-4c6f-4b42-a83b-4d8583bffc16" />
 
 
 ***
