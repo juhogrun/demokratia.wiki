@@ -1,3 +1,5 @@
+## The Problem
+
 For starters, let's see how the world (of Warcraft) looks when you are using the default user interface:
 
 <img width="952" height="523" alt="image" src="https://github.com/user-attachments/assets/efcd34d5-bbd2-4e52-87f9-9205a78f789e" />
@@ -16,7 +18,7 @@ To find out more information about the enemies in the dungeon one could think th
 
 The Adventure Guide, however, has no information about the enemies in the dungeon, except for the bosses.
 
-## Analysis
+## The Analysis
 
 The default user interface shows pretty much no useful information, leaving the player totally stranded in the sea of game mechanics. A beginner has zero chance of understanding what is going on in an end game dungeon, or what they should or could do. The enemies are just a swarm of red name plates, and then you die to an ability you never knew existed or was targeted at you.
 
