@@ -151,7 +151,7 @@ The nameplates should be designed to be easy to view on their own, and while a d
 
 When the nameplates are stacked on the screen, any dynamic size increase on the top or the bottom side will cause overlapping with other nameplates. 
 
-<img width="262" height="500" alt="image" src="https://github.com/user-attachments/assets/5196da9e-399f-401a-8354-0113031ec10b" />
+<img width="131" height="250" alt="image" src="https://github.com/user-attachments/assets/5196da9e-399f-401a-8354-0113031ec10b" />
 
 Hence the nameplates should generally grow only sideways when showing and hiding indicators during combat. 
 
