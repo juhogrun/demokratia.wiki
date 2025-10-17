@@ -161,6 +161,7 @@ Important debuffs applied by the player should appear on the same fixed position
 <img width="252" height="51" alt="image" src="https://github.com/user-attachments/assets/a05b0868-bee5-4f83-8004-00cd6ec97e38" />
 <img width="249" height="48" alt="image" src="https://github.com/user-attachments/assets/45c26126-eb18-4878-8202-2fd401f20445" />
 
+When the nameplates are stacked on the screen, any dynamic size increase on the top or the bottom side will cause overlapping with other nameplates. Hence the nameplates should grow only sideways when showing and hiding indicators during combat.
 
 ***
 
