@@ -155,6 +155,9 @@ When the nameplates are stacked on the screen, any dynamic size increase on the 
 
 Hence the nameplates should generally grow only sideways when showing and hiding indicators during combat. 
 
+<img width="198" height="433" alt="image" src="https://github.com/user-attachments/assets/4f97ee14-2243-4143-bf26-4fedf493dd67" />
+
+
 Dispellable buffs on enemies should be emphasized and the tooltip should be visible on mouse over hover, for educational purposes.
 
 <img width="490" height="251" alt="image" src="https://github.com/user-attachments/assets/8f62cfac-4c6f-4b42-a83b-4d8583bffc16" />
