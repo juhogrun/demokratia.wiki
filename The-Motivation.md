@@ -141,7 +141,7 @@ And stops:
 
 Currently active silences and stops are shown on top of the respective indicators.
 
-Overall, the interrupt assignment, and the interrupt, silence and stop sequencing is similar in spirit to the new Assisted Highlight feature. It provides quite exact directions on what to do, but does not do it for you. Players wanting to achieve peak performance still cannot rely on Assisted Highlight, and the same goes for the these features of Demokratia. Competitive style pulls featuring complex crowd control will still require human touch to orchestrate it all, as they should.
+Overall, the interrupt assignment, and the interrupt, silence and stop sequencing are similar in spirit to the new Assisted Highlight feature. It provides directions on what to do, but does not do it for you. Players wanting to achieve peak performance still cannot rely on Assisted Highlight, and the same goes for the these features of Demokratia. Competitive style pulls featuring complex crowd control will still require human touch to orchestrate it all, as they should.
 
 ***
 [>The Multitude of Features](The-Multitude-of-Features)
