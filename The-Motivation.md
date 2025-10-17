@@ -145,5 +145,13 @@ Currently active silences and stops are shown on top of the respective indicator
 
 Overall, the interrupt assignment, and the interrupt, silence and stop sequencing are similar in spirit to the new Assisted Highlight feature. It provides directions on what to do, but does not do it for you. Players wanting to achieve peak performance still cannot rely on Assisted Highlight, and the same goes for the these features of Demokratia. Competitive style pulls featuring complex crowd control will still require human touch to orchestrate it all, as they should.
 
+### Dispels
+
+Dispellable buffs on enemies should be emphasized and the tooltip should be visible on mouse over hover, for educational purposes.
+
+<img width="445" height="240" alt="image" src="https://github.com/user-attachments/assets/bee3dccb-0238-490e-af7e-a57fd2b28cba" />
+
+
 ***
+
 [>The Multitude of Features](The-Multitude-of-Features)
