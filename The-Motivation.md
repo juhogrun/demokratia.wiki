@@ -149,7 +149,7 @@ Overall, the interrupt assignment, and the interrupt, silence and stop sequencin
 
 The nameplates should be designed to be easy to view on their own, and while a dozen of them is on the screen at the same time. At the same time, they should be showing the relevant information the player needs to effectively fight the enemy, and not show the information they do not need.
 
-When the nameplates are stacked on the screen, any dynamic size increase on the top or the bottom side will cause overlapping with other nameplates. Hence the nameplates should grow only sideways when showing and hiding indicators during combat.
+When the nameplates are stacked on the screen, any dynamic size increase on the top or the bottom side will cause overlapping with other nameplates. Hence the nameplates should grow only sideways when showing and hiding indicators during combat. Demokratia designed nameplates do not have anything growing from the top of bottom of the nameplate. 
 
 Dispellable buffs on enemies should be emphasized and the tooltip should be visible on mouse over hover, for educational purposes.
 
