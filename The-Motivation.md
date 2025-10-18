@@ -161,9 +161,7 @@ In Demokratia design, this is achieved by placing all the enemy buffs on the rig
 
 The nameplate should properly highlight when mousing over, including the cast bar:
 
-<img alt="image" src="https://github.com/user-attachments/assets/6f4fc893-015a-4cdf-8f05-03848eb8b6fc" />
-![Recording 2025-10-18 081411](https://github.com/user-attachments/assets/6f4fc893-015a-4cdf-8f05-03848eb8b6fc)
-[text](https://github.com/user-attachments/assets/6f4fc893-015a-4cdf-8f05-03848eb8b6fc)
+<a href="https://github.com/user-attachments/assets/6f4fc893-015a-4cdf-8f05-03848eb8b6fc"><img alt="image" src="https://github.com/user-attachments/assets/6f4fc893-015a-4cdf-8f05-03848eb8b6fc" /></a>
 
 Dispellable buffs on enemies should be emphasized and the tooltip should be visible on mouse over hover, for educational purposes.
 
