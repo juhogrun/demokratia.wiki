@@ -179,6 +179,7 @@ The most important thing to know about enemy casts is whether or not you can int
 
 * <img width="211" height="31" alt="image" src="https://github.com/user-attachments/assets/f79f3fb5-4ad9-4baa-baae-e0c93e8368c4" /> The cast name text colour changes when the player is out of range to do the primary interrupt
 
+Secondary interrupts are spells like Avenger's Shield and Sigil of Silence. Primary interrupts are spells like Rebuke and Kick.
 
 The nameplate properly highlights when mousing over, including the cast bar:
 
