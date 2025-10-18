@@ -197,7 +197,7 @@ Or nobody can kick:
 
 There is no marker if it is your turn. The size and colour of the marker are obviously configurable, as is almost anything in Demokratia.
 
-The cast bar is the obvious place to put all this information about interrupt availability. The eyes should be where the action is, and in this case the action is on the nameplate's cast bar, not on the action bars or anything that tracks cooldowns.
+The cast bar is the obvious place to put all this information about interrupt availability. The eyes should be where the action is, and in this case the action is on the nameplate's cast bar, not on the action bars or anything else that tracks cooldowns.
 
 The border of the nameplate gets thicker when the enemy is casting on the player:
 
@@ -241,7 +241,7 @@ Active defensives and externals are clearly visible for both the player and the 
 
 ### The overall design of the party frames
 
-Pretty much anything that makes you specifically react by using abilities on a certain player should be visible on the party frames.
+Pretty much anything that makes you specifically react by using abilities on a certain player should be visible on the party frames. If the action is on the party member's health or related status, the eyes should be on the party member's unit frame, not on the action bars or other cooldown tracking widgets.
 
 The party frame indicates whether or not you can dispel a debuff on the target(you have the ability and it is not on cooldown):
 
