@@ -189,6 +189,15 @@ Secondary interrupts are spells like Avenger's Shield and Sigil of Silence. Prim
 
 <img width="187" height="52" alt="image" src="https://github.com/user-attachments/assets/639445f6-29e1-4cf9-a04d-e0b993a91f42" />
 
+The left end of the cast bar has a marker indicating if it is somebody else's turn to kick or nobody can kick:
+
+
+
+There is no marker if it is your turn. The size and colour of the marker are obviously configurable, as is almost anything in Demokratia.
+
+<img width="90" height="104" alt="image" src="https://github.com/user-attachments/assets/41736c81-b968-44d2-9f8b-8b83becdcdb1" />
+
+
 The border of the nameplate gets thicker when the enemy is casting on the player:
 <img width="187" height="52" alt="image" src="https://github.com/user-attachments/assets/80d79860-f7b6-467f-a7d6-b3081424df8a" />
 
