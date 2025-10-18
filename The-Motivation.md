@@ -212,6 +212,8 @@ Important debuffs applied by the player appear on the same fixed positions so th
 
 ### Overall design of the party frames
 
+## The conclusion
+
 ***
 
 [>The Multitude of Features](The-Multitude-of-Features)
