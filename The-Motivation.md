@@ -271,7 +271,7 @@ The party member's defensive cooldowns (and only them) are clearly visible next 
 
 The primary design pattern in Demokratia was "keep your eyes where the action is", and I think it has lead to a good result. The goal was to minimize player's focus bouncing around between the different widgets on the screen for no reason. For example, all the progress in the nameplate layout development was driven by the need to make all necessary information fit in the area of action, and have it visible all the time. The layout ended up being, in my opinion, revolutionary good. The clever design of the nameplate minimizes them overlapping with each other when stacking, and that makes the gameplay feel really good, because you can see everything.
 
-The interrupt, stop and silence scheduler is a completely new design that I have never seen anywhere. I think it is very intuitive to use, due to integration of all the components.  and I hope people will find use for it. Afterall, it can do pretty much everything one needs to coordinate crowd-control and interrupts, and it also teaches people to do those things.
+The interrupt, stop and silence scheduler is a completely new design that I have never seen anywhere. I think it is very intuitive to use. Basically you need to understand what a focus target is and the system takes you from there. and and I hope people will find use for it. Afterall, it can do pretty much everything one needs to coordinate crowd-control and interrupts, and it also teaches people to do those things.
 
 The project has been in development since Dragonflight, and it has brought great enjoyment to me and my friends. I hope everyone enjoys it like I do.
 
