@@ -167,29 +167,17 @@ Placing the cast bar over the enemy name is quite natural if you think about it.
 
 The most important thing to know about enemy casts is whether or not you can interrupt them. In high-end content all the interruptible casts are pretty much equally dangerous, so highlighting different spells by "dangerousness" is not that useful. Hence the cast bar is coloured solely based on your ability to interrupt the spell:
 
-No interrupt available:
+* <img width="209" height="39" alt="image" src="https://github.com/user-attachments/assets/98fc14a4-7d88-4d49-8cb7-9444f4cf902c" /> No interrupt available
 
-<img width="328" height="64" alt="image" src="https://github.com/user-attachments/assets/98fc14a4-7d88-4d49-8cb7-9444f4cf902c" />
+* <img width="209" height="39" alt="image" src="https://github.com/user-attachments/assets/c70d550a-11c7-4eae-ae07-6738a2ad7612" /> Primary interrupt ready before the cast ends
 
-Primary interrupt ready before the cast ends:
+* <img width="209" height="39" alt="image" src="https://github.com/user-attachments/assets/0cb37fe9-485c-404b-a97b-248a276866c8" /> Primary interrupt ready before the cast ends, secondary interrupt ready
 
-<img width="247" height="51" alt="image" src="https://github.com/user-attachments/assets/c70d550a-11c7-4eae-ae07-6738a2ad7612" />
+* <img width="209" height="39" alt="image" src="https://github.com/user-attachments/assets/fa4b0815-c4e9-484b-91d0-93913bc058d8" /> Both interrupts ready
 
-Primary interrupt ready before the cast ends, secondary interrupt ready:
+* <img width="209" height="39" alt="image" src="https://github.com/user-attachments/assets/fc67a565-6d58-4d11-bcfd-03702449e766" /> Only secondary interrupt ready
 
-<img width="244" height="53" alt="image" src="https://github.com/user-attachments/assets/0cb37fe9-485c-404b-a97b-248a276866c8" />
-
-Both interrupts ready:
-
-<img width="211" height="41" alt="image" src="https://github.com/user-attachments/assets/fa4b0815-c4e9-484b-91d0-93913bc058d8" />
-
-Only secondary interrupt ready:
-
-<img width="209" height="39" alt="image" src="https://github.com/user-attachments/assets/fc67a565-6d58-4d11-bcfd-03702449e766" />
-
-Finally, the cast name text colour changes when the player is out of range to do the primary interrupt:
-
-<img width="211" height="31" alt="image" src="https://github.com/user-attachments/assets/f79f3fb5-4ad9-4baa-baae-e0c93e8368c4" />
+* <img width="211" height="31" alt="image" src="https://github.com/user-attachments/assets/f79f3fb5-4ad9-4baa-baae-e0c93e8368c4" /> The cast name text colour changes when the player is out of range to do the primary interrupt
 
 
 The nameplate properly highlights when mousing over, including the cast bar:
