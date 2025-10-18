@@ -273,6 +273,8 @@ The Demokratia design is a clean solution that brings harmony to the World of Wa
 
 The group cooldown scheduler is an uniform in design for interrupts, silences and stops, making it intuitive to use.
 
+The project has been in development since Dragonflight, and it has brought great enjoyment to me and my friends. I hope everyone enjoys it like I do.
+
 <img width="360" height="450" alt="image" src="https://github.com/user-attachments/assets/12cb5640-d70b-4446-bd40-f47548a4fef8" />
 
 DPS player enjoying DPS life
