@@ -167,6 +167,8 @@ Placing the cast bar over the enemy name is quite natural if you think about it.
 
 The most important thing to know about enemy casts is whether or not you can interrupt them. In high-end content all the interruptible casts are pretty much equally dangerous, so highlighting different spells by "dangerousness" is not that useful. Hence the cast bar is coloured solely based on your ability to interrupt the spell:
 
+* <img width="209" height="39" alt="image" src="https://github.com/user-attachments/assets/e529fe75-04b2-477a-af7a-20b8ddca601e" /> Spell cannot be interrupted
+
 * <img width="209" height="39" alt="image" src="https://github.com/user-attachments/assets/98fc14a4-7d88-4d49-8cb7-9444f4cf902c" /> No interrupt available
 
 * <img width="209" height="39" alt="image" src="https://github.com/user-attachments/assets/c70d550a-11c7-4eae-ae07-6738a2ad7612" /> Primary interrupt ready before the cast ends
