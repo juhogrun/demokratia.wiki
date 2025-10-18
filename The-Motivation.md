@@ -165,6 +165,15 @@ The nameplate properly highlights when mousing over, including the cast bar:
 
 If the image is not animated, you can click the image to view it separately.
 
+Focused and/or targeted nameplates are emphasized:
+
+<img width="168" height="39" alt="image" src="https://github.com/user-attachments/assets/12c0a0b2-4649-43b4-b1b3-85819d8e88fe" />
+<img width="170" height="33" alt="image" src="https://github.com/user-attachments/assets/ef8b7736-67d1-4dd8-bea8-115771886892" />
+<img width="252" height="49" alt="image" src="https://github.com/user-attachments/assets/3f1d6168-798b-457d-8c42-3f77346d19fb" />
+<img width="248" height="47" alt="image" src="https://github.com/user-attachments/assets/08d4c43c-4c29-4aee-bb3c-fbc0aeda7b0f" />
+
+Default, focused, targeted, and targeted and focused nameplates, in order.
+
 Dispellable buffs on enemies are emphasized and the tooltip is visible on mouse over hover, for educational purposes.
 
 <img width="490" height="251" alt="image" src="https://github.com/user-attachments/assets/8f62cfac-4c6f-4b42-a83b-4d8583bffc16" />
