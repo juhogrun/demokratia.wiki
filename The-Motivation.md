@@ -234,14 +234,10 @@ Important debuffs applied by the player appear on the same fixed positions so th
 
 ### The defensives
 
-Active defensives and externals are clearly visible for both the player and the party. The player sees an indicator icon for each active defensive and external, and party frames show active defensives on each player. The player hears audible notification when getting an external from another party member. When the player is thinking that he needs to press a defensive, he does not need to spend time checking if he already has one active from another party member, like Pain Suppression from a priest, for example. Having this feature lessens amount of overlapped defensives by quite a lot.
+Active defensives and externals are clearly visible for both the player and the party. The player sees a separate indicator icon for each of his own active defensives and externals in a position that he cannot miss, and party frames show active defensives and externals on each player. The player hears audible notification when getting an external from another party member. When the player is thinking that he needs to press a defensive, he does not need to spend time checking if he already has one active from another party member, like Pain Suppression from a priest, for example. Having this feature lessens amount of overlapped defensives by quite a lot.
 
 <img width="128" height="259" alt="Screenshot 2025-10-18 181944" src="https://github.com/user-attachments/assets/4c477494-efc4-43ba-b263-9a8a1e6b247a" />
 <img width="129" height="241" alt="Screenshot 2025-10-18 181951" src="https://github.com/user-attachments/assets/677dbf83-4283-4404-92ca-ad86833db0b2" />
-
-
-<img width="1078" height="768" alt="image" src="https://github.com/user-attachments/assets/96d75aad-1f0a-46ce-9502-91af13306786" />
-
 
 ### The overall design of the party frames
 
@@ -272,6 +268,8 @@ The party member's defensive cooldowns are clearly visible next to the party uni
 <img width="360" height="450" alt="image" src="https://github.com/user-attachments/assets/12cb5640-d70b-4446-bd40-f47548a4fef8" />
 
 DPS player enjoying DPS life
+
+<img width="1078" height="768" alt="image" src="https://github.com/user-attachments/assets/96d75aad-1f0a-46ce-9502-91af13306786" />
 
 ***
 
