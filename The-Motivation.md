@@ -197,6 +197,8 @@ Or nobody can kick:
 
 There is no marker if it is your turn. The size and colour of the marker are obviously configurable, as is almost anything in Demokratia.
 
+The cast bar is the obvious place to put all this information about interrupt availability. The eyes should be where the action is, and in this case the action is on the nameplate's cast bar, not on the action bars or anything that tracks cooldowns.
+
 The border of the nameplate gets thicker when the enemy is casting on the player:
 
 <img width="187" height="52" alt="image" src="https://github.com/user-attachments/assets/80d79860-f7b6-467f-a7d6-b3081424df8a" />
@@ -232,7 +234,38 @@ Important debuffs applied by the player appear on the same fixed positions so th
 
 ### The defensives
 
+Active defensives and externals are clearly visible for both the player and the party. The player sees an indicator icon for each active defensive and external, and party frames show active defensives on each player. The player hears audible notification when getting an external from another party member. When the player is thinking that he needs to press a defensive, he does not need to spend time checking if he already has one active from another party member, like Pain Suppression from a priest, for example. Having this feature lessens amount of overlapped defensives by quite a lot.
+
+<img width="128" height="259" alt="Screenshot 2025-10-18 181944" src="https://github.com/user-attachments/assets/4c477494-efc4-43ba-b263-9a8a1e6b247a" />
+<img width="129" height="241" alt="Screenshot 2025-10-18 181951" src="https://github.com/user-attachments/assets/677dbf83-4283-4404-92ca-ad86833db0b2" />
+
+
+<img width="1078" height="768" alt="image" src="https://github.com/user-attachments/assets/96d75aad-1f0a-46ce-9502-91af13306786" />
+
+
 ### The overall design of the party frames
+
+Pretty much anything that makes you specifically react by using abilities on a certain player should be visible on the party frames.
+
+The party frame indicates whether or not you can dispel a debuff on the target(you have the ability and it is not on cooldown):
+
+<img width="117" height="125" alt="image" src="https://github.com/user-attachments/assets/1be46700-983b-4b72-9e8e-a2847d0d783d" />
+
+When your dispel is on cooldown, the debuffs are still visible but you can see that you can't do anything about them:
+
+<img width="116" height="116" alt="image" src="https://github.com/user-attachments/assets/5c8c8d59-6b37-40df-a721-1f05835fdb0b" />
+
+The health bar colouring is part of the unit frame modification. Solution for users of other unit frames is just to show a rectangle that you can configure in size and colour as you like. The default setting is a small rectangle on the bottom right corner of the unit frame:
+
+<img width="39" height="38" alt="image" src="https://github.com/user-attachments/assets/78b32a00-6136-4f2e-87a1-2dbc862cbdd3" />
+
+The party frames show any incoming enemy spells so that anybody who can help knows about it and can react:
+
+<img width="111" height="116" alt="image" src="https://github.com/user-attachments/assets/6969fa25-ca11-4451-8993-6c6c651a8288" />
+
+The party member's defensive cooldowns are clearly visible next to the party unit frame, so that it is possible to plan who needs an external when the next damage event happens:
+
+<img width="232" height="582" alt="Screenshot 2025-10-18 182313" src="https://github.com/user-attachments/assets/c43153de-5b55-4887-9d73-99b35863b7fa" />
 
 ## The conclusion
 
