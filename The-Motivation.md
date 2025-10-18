@@ -251,7 +251,7 @@ The party frame indicates whether or not you can dispel a debuff on the target(y
 
 <img width="117" height="125" alt="image" src="https://github.com/user-attachments/assets/1be46700-983b-4b72-9e8e-a2847d0d783d" />
 
-When your dispel is on cooldown, the debuffs are still visible but you can see that you can't do anything about them:
+When your dispel is on cooldown, the debuffs are still visible but you can see from the health bar colour that you can't do anything about them:
 
 <img width="116" height="116" alt="image" src="https://github.com/user-attachments/assets/5c8c8d59-6b37-40df-a721-1f05835fdb0b" />
 
