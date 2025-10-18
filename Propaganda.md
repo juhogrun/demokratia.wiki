@@ -21,7 +21,7 @@ While a lot of combat related UI modifications tend to be designed to be constan
 ## License to Kill
 All of the work in Demokratia is licensed under GPLv3, so even if The Watcher sends assassins after the project, it will survive. Also, all the code* is written by a single individual who is willing to dual license the code if necessary, so it can be integrated to a commercial project such as World of Warcraft without releasing all the source code of the entire project.
 
-*(The WeakAura is 100% original code, the profiles for nameplates do contain 3rd party code with their own licenses.)
+*(The WeakAura is 100% original code, the profile for nameplates do contain 3rd party code with their own licenses.)
 
 ***
 
