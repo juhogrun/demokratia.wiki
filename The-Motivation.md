@@ -269,11 +269,11 @@ The party member's defensive cooldowns (and only them) are clearly visible next 
 
 ## The conclusion
 
-The goal was to make combat user interface for World of Warcraft that looks clean and professional, while making high-end dungeon content fun and intuitive to do. I wanted to create something that I would enjoy myself, while also helping my friends to join me in the game I like to play.
+The goal was to make combat user interface for World of Warcraft that looks clean and professional, while making high-end dungeon content fun and intuitive to do. I wanted to create something that I would enjoy myself, while also helping my friends to join me in the game I like to play. Most of my friends decided not to play, so I instead doubled down on the features and ease of use to get random strangers to like the design. After all, Demokratia has more power when more people believe in it and use it.
 
 The primary design pattern in Demokratia was "keep your eyes where the action is", and I think it has lead to a good result. For example, all the progress in the nameplate layout development was driven by the need to make all necessary information fit in the area of action, and have it visible all the time. The layout ended up being, in my opinion, revolutionary good. The clever design of the nameplate minimizes them overlapping with each other when stacking, and that makes the gameplay feel really good, because you can see everything.
 
-The interrupt, stop and silence scheduler is a completely new design that I have never seen anywhere. I think it is very intuitive to use. You just need to understand what a focus target is and the system takes you from there, starting simply with a highlighted nameplate and a suggestion to "FOCUS". It can do pretty much everything one needs to coordinate crowd-control and interrupts, and it also teaches people to do those things by making indicators for those things fit the user interface seamlessly. Basically, you could use a bunch of other ad-hoc solutions, or you could just Demokratia and have everything you need in a neat package.
+The interrupt, stop and silence scheduler is a completely new design that I have never seen anywhere. I think it is very intuitive to use. You just need to understand what a focus target is and the system takes you from there, starting simply with a highlighted nameplate and a suggestion to "FOCUS". No need for any special macros or anything like that, you just need to focus a target. Demokratia can do pretty much everything one needs to coordinate crowd-control and interrupts, and it also teaches people to do those things by making indicators for those things fit the user interface seamlessly. Basically, you could use a bunch of other ad-hoc solutions, or you could just Demokratia and have everything you need in a neat package.
 
 The project has been in development since Dragonflight, and it has brought great enjoyment to me. I hope everyone enjoys it like I do.
 
@@ -281,7 +281,7 @@ The project has been in development since Dragonflight, and it has brought great
 
 I believe Demokratia is dead on arrival for Midnight.
 
-# What about Classic?
+## What about Classic?
 
 Support for Classic will be developed when I find interest to play a Classic variant of any kind.
 
