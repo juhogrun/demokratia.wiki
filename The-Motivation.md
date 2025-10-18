@@ -247,7 +247,7 @@ Active defensives and externals are clearly visible for both the player and the 
 
 Pretty much anything that makes you specifically react by using abilities on a certain player should be visible on the party frames. If the action is on the party member's health or related status, the eyes should be on the party member's unit frame, not on the action bars or other cooldown tracking widgets.
 
-The party frame indicates whether or not you can dispel a debuff on the target(you have the ability and it is not on cooldown):
+The party frame indicates whether or not you can dispel a debuff on the target (you have the ability and it is not on cooldown):
 
 <img width="117" height="125" alt="image" src="https://github.com/user-attachments/assets/1be46700-983b-4b72-9e8e-a2847d0d783d" />
 
