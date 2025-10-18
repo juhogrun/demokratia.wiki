@@ -269,7 +269,7 @@ The party member's defensive cooldowns (and only them) are clearly visible next 
 
 ## The Conclusion
 
-The goal was to make combat user interface for World of Warcraft that looks clean and professional, while making high-end dungeon content fun and intuitive to do. I wanted to create something that I would enjoy myself, while also helping my friends to join me in the game I like to play. Most of my friends decided not to play, so I instead doubled down on the features and ease of use to get random strangers to like the design. After all, Demokratia has more power when more people believe in it and use it.
+The goal was to make combat user interface for World of Warcraft that looks clean and professional, while making high-end dungeon content fun and intuitive to do. I wanted to create something that I would enjoy myself, while also helping my friends join me in the game I like to play. Most of my friends decided not to play, so I instead doubled down on the features and ease of use to get random strangers to like the design. After all, Demokratia has more power when more people believe in it and use it.
 
 The primary design pattern in Demokratia was "keep your eyes where the action is", and I think it has lead to a good result. For example, all the progress in the nameplate layout development was driven by the need to make all necessary information fit in the area of action, and have it visible all the time. The layout ended up being, in my opinion, revolutionary good. The clever design of the nameplate minimizes them overlapping with each other when stacking, and that makes the gameplay feel really good, because you can see everything.
 
