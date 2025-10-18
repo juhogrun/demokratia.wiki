@@ -197,11 +197,11 @@ Or nobody can kick:
 
 There is no marker if it is your turn. The size and colour of the marker are obviously configurable, as is almost anything in Demokratia.
 
-
-
 The border of the nameplate gets thicker when the enemy is casting on the player:
 
 <img width="187" height="52" alt="image" src="https://github.com/user-attachments/assets/80d79860-f7b6-467f-a7d6-b3081424df8a" />
+
+The border is coloured according to threat status. Green is good, red is bad, purple means something like a pet or elemental is tanking.
 
 The nameplate properly highlights when mousing over, including the cast bar:
 
