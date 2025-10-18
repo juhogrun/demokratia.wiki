@@ -161,6 +161,8 @@ In Demokratia design, this is achieved by placing all the enemy buffs on the rig
 
 The nameplate should properly highlight when mousing over, including the cast bar:
 
+<a href="https://github.com/user-attachments/assets/bcba1f33-ffb1-4aab-87b4-bd84daf0caff"><img alt="image" src="https://github.com/user-attachments/assets/bcba1f33-ffb1-4aab-87b4-bd84daf0caff" /></a>
+
 <img width="254" height="62" alt="image" src="https://github.com/user-attachments/assets/45369d62-e4ca-410c-b3a4-5caff7455636" />
 <img width="249" height="54" alt="image" src="https://github.com/user-attachments/assets/0a39b620-79e4-4a28-9849-1cf992be81f0" />
 
