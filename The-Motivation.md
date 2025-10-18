@@ -149,7 +149,7 @@ Additionally, Demokratia assigns everyone a target marker
 
 Overall, the interrupt assignment, and the interrupt, silence and stop sequencing are similar in spirit to the new Assisted Highlight feature. It provides directions on what to do, but does not do it for you. Players wanting to achieve peak performance still cannot rely on Assisted Highlight, and the same goes for the these features of Demokratia. Competitive style pulls featuring complex crowd control will still require human touch to orchestrate it all, as they should.
 
-### Overall design of the enemy nameplate
+### The overall design of the enemy nameplate
 
 The nameplates should be designed to be easy to view on their own, and while a dozen of them is on the screen at the same time. At the same time, they should be showing the relevant information the player needs to effectively fight the enemy, and not show the information they do not need.
 
@@ -232,7 +232,7 @@ Important debuffs applied by the player appear on the same fixed positions so th
 
 ### The defensives
 
-### Overall design of the party frames
+### The overall design of the party frames
 
 ## The conclusion
 
