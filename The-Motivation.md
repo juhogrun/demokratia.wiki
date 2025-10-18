@@ -267,7 +267,7 @@ The party member's defensive cooldowns (and only them) are clearly visible next 
 
 <img width="232" height="582" alt="Screenshot 2025-10-18 182313" src="https://github.com/user-attachments/assets/c43153de-5b55-4887-9d73-99b35863b7fa" />
 
-## The conclusion
+## The Conclusion
 
 The goal was to make combat user interface for World of Warcraft that looks clean and professional, while making high-end dungeon content fun and intuitive to do. I wanted to create something that I would enjoy myself, while also helping my friends to join me in the game I like to play. Most of my friends decided not to play, so I instead doubled down on the features and ease of use to get random strangers to like the design. After all, Demokratia has more power when more people believe in it and use it.
 
