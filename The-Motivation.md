@@ -163,6 +163,8 @@ The enemy name is abbreviated because that way the name fits in the nameplate, a
 
 The spell names on the nameplate cast bar are abbreviated as well, for the same reason. That can feel weird at first if you are not used to it, but getting used to it takes no time. All you care about is the last part of the name. "Bolt", "Barrage", "Spray", seeing those is important because they are different. But there is no real gameplay difference between "Acid Spray" and "Voidshadow Spray".
 
+Placing the cast bar over the enemy name is quite natural if you think about it. When the enemy is not casting, it is most easily identified by its name. When the enemy is casting, by far the most important identifying information is the name of the spell being cast, and you do not care about the enemy's name at all at that very moment. The name is occupying prime real estate, and the cast bar deserves to be there when it is visible.
+
 The nameplate properly highlights when mousing over, including the cast bar:
 
 <a href="https://github.com/user-attachments/assets/bcba1f33-ffb1-4aab-87b4-bd84daf0caff"><img alt="image" src="https://github.com/user-attachments/assets/bcba1f33-ffb1-4aab-87b4-bd84daf0caff" /></a>
