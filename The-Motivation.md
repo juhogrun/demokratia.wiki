@@ -277,11 +277,11 @@ The interrupt, stop and silence scheduler is a completely new design that I have
 
 The project has been in development since Dragonflight, and it has brought great enjoyment to me. I hope everyone enjoys it like I do.
 
-## What about Midnight?
+### What about Midnight?
 
 I believe Demokratia is dead on arrival for Midnight.
 
-## What about Classic?
+### What about Classic?
 
 Support for Classic will be developed when I find interest to play a Classic variant of any kind.
 
