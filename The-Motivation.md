@@ -240,6 +240,8 @@ Active defensives and externals are clearly visible for both the player and the 
 
 <img width="128" height="259" alt="Screenshot 2025-10-18 181944" src="https://github.com/user-attachments/assets/4c477494-efc4-43ba-b263-9a8a1e6b247a" />
 <img width="129" height="241" alt="Screenshot 2025-10-18 181951" src="https://github.com/user-attachments/assets/677dbf83-4283-4404-92ca-ad86833db0b2" />
+<img width="350" height="250" alt="image" src="https://github.com/user-attachments/assets/96d75aad-1f0a-46ce-9502-91af13306786" />
+
 
 ### The overall design of the party frames
 
@@ -272,8 +274,6 @@ The Demokratia design makes the World of Warcraft.
 <img width="360" height="450" alt="image" src="https://github.com/user-attachments/assets/12cb5640-d70b-4446-bd40-f47548a4fef8" />
 
 DPS player enjoying DPS life
-
-<img width="1078" height="768" alt="image" src="https://github.com/user-attachments/assets/96d75aad-1f0a-46ce-9502-91af13306786" />
 
 ***
 
