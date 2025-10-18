@@ -89,6 +89,8 @@ In boss encounters the boss mod, either one internal to the game or an addon, ca
 
 <img width="930" height="212" alt="image" src="https://github.com/user-attachments/assets/0bd010fc-989a-4ba3-9a18-2d12453b2202" />
 
+The enemy spell icons can be enabled separately for out of combat, for in combat and for boss encounters, according to the player's liking.
+
 Enemies casting interruptible spells have an indicator attached to their nameplate, coloured based on approximately how many players are needed to keep it from casting using interrupts. The number on the right side of the coloured indicator tells how many players are expected to be interrupting the enemy:
 
 <img width="271" height="43" alt="image" src="https://github.com/user-attachments/assets/49dd6702-b4bc-4965-9f58-9a19350725c5" />
