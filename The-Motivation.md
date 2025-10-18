@@ -183,6 +183,11 @@ The most important thing to know about enemy casts is whether or not you can int
 
 Secondary interrupts are spells like Avenger's Shield and Sigil of Silence. Primary interrupts are spells like Rebuke and Kick.
 
+<img width="187" height="52" alt="image" src="https://github.com/user-attachments/assets/639445f6-29e1-4cf9-a04d-e0b993a91f42" />
+
+The border of the nameplate gets thicker when the enemy is casting on the player:
+<img width="187" height="52" alt="image" src="https://github.com/user-attachments/assets/80d79860-f7b6-467f-a7d6-b3081424df8a" />
+
 The nameplate properly highlights when mousing over, including the cast bar:
 
 <a href="https://github.com/user-attachments/assets/bcba1f33-ffb1-4aab-87b4-bd84daf0caff"><img alt="image" src="https://github.com/user-attachments/assets/bcba1f33-ffb1-4aab-87b4-bd84daf0caff" /></a>
