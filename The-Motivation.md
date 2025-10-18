@@ -98,7 +98,9 @@ Having this information in the game is something that helps beginners and advanc
 
 ### The Interrupts and Stops
 
-When engaged in combat with the enemies, they will start casting their spells. These spells cannot be allowed to be cast, so they need to be either interrupted or stopped with crowd-control spells. The general approach to handling this is assigning markers to party members, who then apply their marker to the enemy they choose to interrupt. Or the leader or the tank applies markers to the enemies, and the party members interrupt the enemies that have their markers. Demokratia has options to match both of these playstyles. It matches players the with markers, and the leader can automatically apply markers to enemies that are identified as casters, or the party members can mark enemies on their own, automatically using the marker Demokratia assigned to them. In both playstyles players assign the marked target as their focus target, and often interrupt the target without even looking, based on sound cues.
+When engaged in combat with the enemies, they will start casting their spells. These spells cannot be allowed to be cast, so they need to be either interrupted or stopped with crowd-control spells. The general approach to handling this is assigning markers to party members, who then apply their marker to the enemy they choose to interrupt. Or the leader or the tank applies markers to the enemies, and the party members interrupt the enemies that have their markers. Demokratia has options to match both of these playstyles. It matches players the with markers, and the leader can automatically apply markers to enemies that are identified as casters, or the party members can mark enemies on their own, automatically using the marker Demokratia assigned to them. In both playstyles players assign the marked target as their focus target, and often interrupt the target without even looking, based on sound cues. The list of Demokratia assigned markers are also shown on the UI and the list can be printed into the chat:
+
+<img width="128" height="31" alt="image" src="https://github.com/user-attachments/assets/20fe0433-c13e-446d-8552-5211dc3e9b3e" />
 
 When multiple players need to interrupt the same enemy, there is an obvious problem: the enemy can have only one marker assigned to it. First of all, let's tackle the problem of how to know how many players are already focusing the particular enemy. We add a feature to the "interruptable spells" indicator on the top of the nameplate, and show how many players are focusing the target:
 
@@ -142,6 +144,8 @@ And stops:
 <img width="118" height="174" alt="image" src="https://github.com/user-attachments/assets/b2e69d3e-346f-4f60-a4c9-68226501ffa6" />
 
 Currently active silences and stops are shown on top of the respective indicators.
+
+Additionally, Demokratia assigns everyone a target marker
 
 Overall, the interrupt assignment, and the interrupt, silence and stop sequencing are similar in spirit to the new Assisted Highlight feature. It provides directions on what to do, but does not do it for you. Players wanting to achieve peak performance still cannot rely on Assisted Highlight, and the same goes for the these features of Demokratia. Competitive style pulls featuring complex crowd control will still require human touch to orchestrate it all, as they should.
 
