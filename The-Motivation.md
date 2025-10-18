@@ -269,7 +269,7 @@ The party member's defensive cooldowns (and only them) are clearly visible next 
 
 ## The conclusion
 
-The Demokratia design makes the World of Warcraft.
+The Demokratia design is a clean solution that brings harmony to the World of Warcraft user interface. Overlapping elements are minimized by taming the nameplates with a clever design. The "keep your eyes where the action is" principle minimizes player's focus bouncing around between the widgets on the screen: For example, the enemy cast bar shows if your interrupt spells are ready, you are close enough to interrupt, and whether or not it is your turn to interrupt. The dispel indicator on the unit frames shows if your dispel ability is actually ready. No need to look at separate cooldown indicators, and you can just focus on the elements of the UI that you interact with. The group cooldown sequencer is uniform in design for interrupts, silences and stops, making it intuitive and easy to use. 
 
 <img width="360" height="450" alt="image" src="https://github.com/user-attachments/assets/12cb5640-d70b-4446-bd40-f47548a4fef8" />
 
