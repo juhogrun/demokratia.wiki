@@ -219,6 +219,10 @@ Important debuffs applied by the player appear on the same fixed positions so th
 
 ## The conclusion
 
+<img width="720" height="899" alt="image" src="https://github.com/user-attachments/assets/12cb5640-d70b-4446-bd40-f47548a4fef8" />
+
+DPS player enjoying DPS life
+
 ***
 
 [>The Multitude of Features](The-Multitude-of-Features)
