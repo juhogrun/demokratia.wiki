@@ -190,6 +190,7 @@ Secondary interrupts are spells like Avenger's Shield and Sigil of Silence. Prim
 The left end of the cast bar has a marker indicating if it is somebody else's turn to kick: 
 
 <img width="62" height="56" alt="image" src="https://github.com/user-attachments/assets/844e122f-8ec9-4a8b-a93d-f4bc69414120" />
+<img width="38" height="40" alt="image" src="https://github.com/user-attachments/assets/2701959a-5907-47cf-a837-2146c8a99f76" />
 
 Or nobody can kick:
 
