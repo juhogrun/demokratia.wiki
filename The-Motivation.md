@@ -269,12 +269,17 @@ The party member's defensive cooldowns (and only them) are clearly visible next 
 
 ## The conclusion
 
-The Demokratia design is a clean solution that brings harmony to the World of Warcraft user interface. Overlapping elements are minimized by taming the nameplates with a clever design. The "keep your eyes where the action is" principle minimizes player's focus bouncing around between the widgets on the screen. For example, enemy cast bar has on it all the indicators relevant to the player: the player sees if their interrupt spell(s) are ready, they are close enough to interrupt, and whether or not it is their turn to interrupt. The dispel indicator on the unit frames shows if their dispel ability is actually ready, in addition to showing the existence of a dispelable debuff. No need to look at separate cooldown indicators, and you can just focus on the elements of the UI that you interact with.
+The primary design pattern in Demokratia was "keep your eyes where the action is", and I think it has lead to a good result. The goal was to minimize player's focus bouncing around between the different widgets on the screen for no reason. For example, all the progress in the nameplate layout development was driven by the need to make all necessary information fit in the area of action, and have it visible all the time. The layout ended up being, in my opinion, revolutionary good. The clever design of the nameplate minimizes them overlapping with each other when stacking, and that makes the gameplay feel really good, because you can see everything.
 
-The group cooldown scheduler is an uniform in design for interrupts, silences and stops, making it intuitive to use.
+The interrupt, stop and silence scheduler is a completely new design that I have never seen anywhere. I think it is very intuitive to use, due to integration of all the components.  and I hope people will find use for it. Afterall, it can do pretty much everything one needs to coordinate crowd-control and interrupts, and it also teaches people to do those things.
 
 The project has been in development since Dragonflight, and it has brought great enjoyment to me and my friends. I hope everyone enjoys it like I do.
 
+## What about Midnight?
+
+# What about Classic?
+
+***
 <img width="360" height="450" alt="image" src="https://github.com/user-attachments/assets/12cb5640-d70b-4446-bd40-f47548a4fef8" />
 
 DPS player enjoying DPS life
