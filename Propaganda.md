@@ -19,7 +19,9 @@ An adventurer facing a difficult dungeon without and with the help of Demokratia
 While a lot of combat related UI modifications tend to be designed to be constantly maintained by the author, this is not the case with Demokratia. Demokratia is designed to be as maintenance free as possible to show what can be done with engineering solutions instead of raw manpower. These engineering solutions could be very easily appropriated by the The Watcher, making the life of all the peoples of Azeroth a lot better.
 
 ## License to Kill
-All of the work in Demokratia is licensed under GPLv3, so even if The Watcher sends assassins after the project, it will survive. Also, all the code* is written by a single individual who is willing to dual license the code if necessary, so it can be integrated to a commercial project such as World of Warcraft without releasing all the source code of the entire project. (*The WeakAura is 100% original code, the profiles for nameplates do contain 3rd party code with their own licenses.)
+All of the work in Demokratia is licensed under GPLv3, so even if The Watcher sends assassins after the project, it will survive. Also, all the code* is written by a single individual who is willing to dual license the code if necessary, so it can be integrated to a commercial project such as World of Warcraft without releasing all the source code of the entire project.
+
+*(The WeakAura is 100% original code, the profiles for nameplates do contain 3rd party code with their own licenses.)
 
 ***
 
