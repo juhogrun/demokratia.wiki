@@ -159,6 +159,10 @@ Hence the nameplates should generally grow only sideways when showing and hiding
 
 In Demokratia design, this is achieved by placing all the enemy buffs on the right side, player applied debuffs over the bottom half of the healthbar portion of the nameplate, and the cast bar over the enemy name, on the top half of the healthbar portion of the nameplate. Target marker and enemy spell icons are anchored the left side of the nameplate. Obviously nameplates in movement might still overlap, but that cannot be helped.
 
+The enemy name is abbreviated because that way the name fits in the nameplate, and you do not actually lose any useful information by doing that. The last part of the name is show in full, and that is what usually describes the enemy fully. "Darktroll Shaman" or "D. Shaman", "Frostwhelp Shaman" or "F. Shaman", no real difference there.
+
+The spell names on the nameplate cast bar are abbreviated as well, for the same reason. That can feel weird at first if you are not used to it, but getting used to it takes no time. All you care about is the last part of the name. "Bolt", "Barrage", "Spray", seeing those is important because they are different. But there is no real gameplay difference between "Acid Spray" and "Voidshadow Spray".
+
 The nameplate properly highlights when mousing over, including the cast bar:
 
 <a href="https://github.com/user-attachments/assets/bcba1f33-ffb1-4aab-87b4-bd84daf0caff"><img alt="image" src="https://github.com/user-attachments/assets/bcba1f33-ffb1-4aab-87b4-bd84daf0caff" /></a>
