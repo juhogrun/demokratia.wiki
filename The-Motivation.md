@@ -230,6 +230,8 @@ Important debuffs applied by the player appear on the same fixed positions so th
 <img width="252" height="51" alt="image" src="https://github.com/user-attachments/assets/a05b0868-bee5-4f83-8004-00cd6ec97e38" />
 <img width="249" height="48" alt="image" src="https://github.com/user-attachments/assets/45c26126-eb18-4878-8202-2fd401f20445" />
 
+### The defensives
+
 ### Overall design of the party frames
 
 ## The conclusion
