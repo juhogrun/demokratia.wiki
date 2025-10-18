@@ -261,7 +261,7 @@ The party frames show any incoming enemy spells so that anybody who can help kno
 
 <img width="111" height="116" alt="image" src="https://github.com/user-attachments/assets/6969fa25-ca11-4451-8993-6c6c651a8288" />
 
-The party member's defensive cooldowns are clearly visible next to the party unit frame, so that it is possible to plan who needs an external when the next damage event happens:
+The party member's defensive cooldowns (and only them) are clearly visible next to the party unit frame, so that it is possible to plan who needs an external when the next damage event happens:
 
 <img width="232" height="582" alt="Screenshot 2025-10-18 182313" src="https://github.com/user-attachments/assets/c43153de-5b55-4887-9d73-99b35863b7fa" />
 
