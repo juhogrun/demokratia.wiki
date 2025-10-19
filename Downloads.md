@@ -7,3 +7,6 @@ When first installing Demokratia, its database will be empty and thus you will n
 ## Disclaimer
 
 Demokratia has been tested with minimal set of addons, consisting only of WeakAuras and Details! with and without Plater, and with full addon configuration containing dozens of addons and WeakAuras, without any problems. There hasn't been a hitch neither with Intel i7-9700k system from 2018 nor with modern AMD Ryzen 9 9950x system from 2024, but your mileage may vary.
+
+## The Components
+The Demokratia Project is delivered in multiple individual components. The bulk of the features are put to the Demokratia WeakAura that contains almost everything. Additionally, Demokratia Plater Profile contains nameplate layout modifications and Grid2 plugins and profile contain unit frame modifications.
