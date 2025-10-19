@@ -294,7 +294,7 @@ Then there is the idea that you do not need to have stuff visible in the user in
 
 Stay tuned.
 
-### A letter the The Watcher
+### A message to The Watcher
 
 ***
 
