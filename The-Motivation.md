@@ -279,7 +279,11 @@ The project has been in development since Dragonflight, and it has brought great
 
 ### What about Midnight?
 
-I believe Demokratia is dead on arrival for Midnight. The addon programming interface changes are likely to prevent much of the functionality from working. However the ideals of Demokratia can live on. I vehemently believe that Demokratia is a very strong design, and The Watcher should take note and copy it. Some say it is too strong. They do. Some say think they don't like it. To them I say: "You think you don't, but you do."
+I believe Demokratia is dead on arrival for Midnight. The addon programming interface changes are likely to prevent much of the functionality from working. However the ideals of Demokratia can live on. I vehemently believe that Demokratia is a very strong design, and The Watcher should take note and copy it. Or his competitors. Some say it is too strong. They do. Some say think they don't like it. To them I say: "You think you don't, but you do."
+
+Some people say they want all user interface nuked to hell, because they long for a simpler game. Sure, if the UI is simplified so that you cannot see much, the gameplay has to be simplified as well. My opinion about this is that if the game is made simpler, you can still have a decent user interface to go with it. There is no need to force the simple gameplay by making the player blind.
+
+Another thing I have heard is that you do not need to have all this information shown in the game, because you can just look the stuff up before playing or memorize it. Well, first of all, that is gatekeeping new players for absolute no reason, because they will have no idea where to look up these things. Secondly, look up how? You mean, first make somebody else play the game, generate maps with mobs put on them, and assign enemy data that you can view at your leisure. The spell data that is gathered the same way as Demokratia does it for its own usage. And let's be real here, it is not 5 people in a dungeon group looking up the stuff in advance, it is very likely one person that does the work and then the rest get carried by the one person arranging everything and telling everything, essentially acting as volunteer slave labour. Sure, World of Warcraft is a wonderful game where you can achieve things together, but sadly most of the time it feels like the "together" part is quite narrow slice of the whole pie. Also stuff you look up most likely is the "meta" shit, basically copying stuff without any real thought.
 
 ### What about Classic?
 
