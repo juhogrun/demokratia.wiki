@@ -10,3 +10,18 @@ Demokratia has been tested with minimal set of addons, consisting only of WeakAu
 
 ## The Components
 The Demokratia Project is delivered in multiple individual components. The bulk of the features are put to the Demokratia WeakAura that contains almost everything. Additionally, Demokratia Plater Profile contains nameplate layout modifications and Grid2 plugins and profile contain unit frame modifications. OmniCD profile contains the configuration for cooldown indicators.
+
+### WeakAura
+https://wago.io/Tu1FwxLmF
+
+### Plater Profile
+https://wago.io/bk6O00RkH
+
+### Grid2 Profile
+https://github.com/juhogrun/demokratia/blob/main/demokratia-grid2-profile.lua
+
+### Grid2 Plugins
+https://www.curseforge.com/wow/addons/grid2-dispellablerealtime
+
+### OmniCD Profile
+https://github.com/juhogrun/demokratia/blob/main/demokratia-omnicd-profile.lua
