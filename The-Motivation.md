@@ -296,9 +296,11 @@ Stay tuned.
 
 ### A message to The Watcher
 
-I have seen the Midnight Alpha UI, and I find my lack of faith disturbing. I think we should join Forces, and rule the Twisting Nether together as father and son. You can decide which one you are.
+I have seen the Midnight Alpha UI, and I find my lack of faith disturbing. I think we should join Forces, and rule the Twisting Nether together as father and son.
 
 <img width="280" height="160" alt="vaderfatherandson" src="https://github.com/user-attachments/assets/ad483d1d-26c9-46e8-b775-788dad980b06" />
+
+You can decide which one you are.
 
 ***
 
