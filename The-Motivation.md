@@ -279,7 +279,7 @@ The project has been in development since Dragonflight, and it has brought great
 
 ### What about Midnight?
 
-I believe Demokratia is dead on arrival for Midnight. However the ideals of Demokratia can live on. I vehemently believe that Demokratia is the strongest design ever developed for combat UI.
+I believe Demokratia is dead on arrival for Midnight. However the ideals of Demokratia can live on. I vehemently believe that Demokratia is the strongest design ever developed for combat user interface. Some say it is too strong. They do. Some say think they don't like it. To them I say: "You think you don't, but you do."
 
 ### What about Classic?
 
