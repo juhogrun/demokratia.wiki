@@ -1,4 +1,4 @@
-You should also take a look at the [Propaganda](Propaganda)!
+You should also take a look at the [Propaganda](Propaganda)! Or perhaps you want to see some [Screenshots and Videos?](Gallery)
 
 ## Note
 
