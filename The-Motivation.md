@@ -289,7 +289,7 @@ Then there is the idea that you do not need to have stuff visible in the user in
 
 ### What about Classic?
 
-Support for Classic will be developed when I find interest to play a Classic variant of any kind.
+Stay tuned.
 
 ***
 <img width="360" height="450" alt="image" src="https://github.com/user-attachments/assets/12cb5640-d70b-4446-bd40-f47548a4fef8" />
