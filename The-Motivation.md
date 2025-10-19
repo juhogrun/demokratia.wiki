@@ -2,7 +2,7 @@
 
 For starters, let's see how the world (of Warcraft) looks when you are using the default user interface:
 
-<img width="476" height="261" alt="image" src="https://github.com/user-attachments/assets/efcd34d5-bbd2-4e52-87f9-9205a78f789e" />
+<img width="420" height="287" alt="image" src="https://github.com/user-attachments/assets/efcd34d5-bbd2-4e52-87f9-9205a78f789e" />
 
 You can see the enemy health and on-going casts. There is no indication of enemy cast targets on the nameplates or the party unit frames, but at least you can see the cast target for one enemy from the target of target frame. You also get to see the target marker icon and and the dragon emblem indicating whether the enemy is elite or not. You can't get much information, and all the information you get isn't even useful. More on that later.
 
