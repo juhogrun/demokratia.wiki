@@ -101,7 +101,11 @@ Having this information in the game is something that helps beginners and advanc
 
 ### The Interrupts and Stops
 
-When engaged in combat with the enemies, they will start casting their spells. These spells cannot be allowed to be cast, so they need to be either interrupted or stopped with crowd-control spells. The general approach to handling this is assigning markers to party members, who then apply their marker to the enemy they choose to interrupt. Or the leader or the tank applies markers to the enemies, and the party members interrupt the enemies that have their markers. Demokratia has options to match both of these playstyles. It matches players the with markers, and the leader can automatically apply markers to enemies that are identified as casters, or the party members can mark enemies on their own, automatically using the marker Demokratia assigned to them. In both playstyles players assign the marked target as their focus target, and often interrupt the target without even looking, based on sound cues. The list of Demokratia assigned markers are also shown on the UI and the list can be printed into the chat:
+When engaged in combat with the enemies, they will start casting their spells. These spells cannot be allowed to be cast, so they need to be either interrupted or stopped with crowd-control spells. The general approach to handling this is assigning markers to party members, who then apply their marker to the enemy they choose to interrupt. Or the leader or the tank applies markers to the enemies, and the party members interrupt the enemies that have their markers. Demokratia has options to match both of these playstyles. It matches players the with markers, and the leader can automatically apply markers to enemies that are identified as casters, or the party members can mark enemies on their own, automatically using the marker Demokratia assigned to them. In both playstyles players assign the marked target as their focus target, and often interrupt the target without even looking, based on sound cues.
+
+When player casts an interrupt or a single target stop spell, Demokratia plays a quick sound effect. This is to add feedback to the key presses, so you know if actually casted your spell already or not.
+
+The list of Demokratia assigned markers are also shown on the UI and the list can be printed into the chat:
 
 <img width="128" height="31" alt="image" src="https://github.com/user-attachments/assets/20fe0433-c13e-446d-8552-5211dc3e9b3e" />
 
