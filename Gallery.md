@@ -2,8 +2,6 @@
 
 <a href="https://www.youtube.com/watch?v=gatfEKgzwR4"><img width="475" height="310" alt="image" src="https://github.com/user-attachments/assets/d238521d-5ef1-4417-b408-3c72abe0c201" /></a>
 
-https://www.youtube.com/watch?v=gatfEKgzwR4
-
 https://www.youtube.com/watch?v=UXTplRvAuv4
 
 # Screenshots
