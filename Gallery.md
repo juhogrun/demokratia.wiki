@@ -7,7 +7,7 @@
 
 # Screenshots
 
-<img width="333" height="190" alt="Screenshot 2025-10-15 161909" src="https://github.com/user-attachments/assets/97c2cf13-2268-4ec4-bc29-5e59ec425cb7" />
+<img width="666" height="380" alt="Screenshot 2025-10-15 161909" src="https://github.com/user-attachments/assets/97c2cf13-2268-4ec4-bc29-5e59ec425cb7" />
 
 <img width="360" height="450" alt="image" src="https://github.com/user-attachments/assets/12cb5640-d70b-4446-bd40-f47548a4fef8" />
 
