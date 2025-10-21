@@ -286,7 +286,7 @@ The project has been in development since Dragonflight, and it has brought great
 
 ### What about Midnight?
 
-I believe Demokratia is dead on arrival for Midnight. The addon programming interface changes are likely to prevent much of the functionality from working. However the ideals of Demokratia can live on. I vehemently believe that Demokratia is a very strong design, and The Watcher should take note and copy it. Or his competitors. Some say it is too strong. They do. Some say think they don't like it. To them I say: "You think you don't, but you do."
+I believe Demokratia is dead on arrival for Midnight. The addon programming interface changes are likely to prevent much of the functionality from working. However the ideals of Demokratia can live on. I vehemently believe that Demokratia is a very strong design, and The Watcher should take note and copy it, if not all, at least parts of it. Or his competitors. Some say it is too strong. They do. Some say think they don't like it. To them I say: "You think you don't, but you do."
 
 Some people say they want all user interface nuked to hell, because they long for a simpler game. Sure, if the UI is simplified so that you cannot see much, the gameplay has to be simplified as well. My opinion about this is that if the game is made simpler, you can still have a decent user interface to go with it. There is no need to force the simple gameplay by making the player effectively blind.
 
