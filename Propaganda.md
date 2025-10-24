@@ -25,4 +25,4 @@ All of the work in Demokratia is licensed under GPLv3, so even if The Watcher se
 
 ***
 
-[>The Motivation](The-Motivation)
+Onwards to [>The Motivation](The-Motivation)
