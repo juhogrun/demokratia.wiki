@@ -13,7 +13,9 @@
 
 # Youtube Ads
 
-https://www.youtube.com/shorts/en7ZelqLvGk
+[![](https://img.youtube.com/vi/en7ZelqLvGk/0.jpg)](https://www.youtube.com/shorts/en7ZelqLvGk)
+
+
 
 ***
 Convinced? [Download](Downloads) Demokratia!
