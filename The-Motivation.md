@@ -308,4 +308,4 @@ You can decide which one you are.
 
 ***
 
-[>The Options](The-Options)
+Next, [>The Options](The-Options)
