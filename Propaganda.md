@@ -1,6 +1,7 @@
 <img width="240" height="135" alt="The Watcher, allegedly" src="https://github.com/user-attachments/assets/392e1f48-da59-4316-aee7-70da96ddef05" />
 The Watcher, allegedly
 
+
 The Watcher has declared war on the people and threatens to seize the means of production. As his master before him, he is bitter of how others can achieve beautiful things with the song of creation. Like any tyrant, he thinks that when he is in full control everything will be better. Like any tyrant, he will impoverish and lay waste instead. Again, it is up to the free peoples of Azeroth to fight back and find their salvation.
 
 # Demokratia
