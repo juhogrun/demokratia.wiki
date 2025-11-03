@@ -16,7 +16,7 @@ The Watcher is likely to succeed on creating a passable UI experience for the ra
 <img width="213" height="314" alt="Screenshot 2025-10-14 140457" src="https://github.com/user-attachments/assets/683c5041-d7ca-4ac7-bc87-0bd91b57ef1a" />
 <img width="278" height="315" alt="Screenshot 2025-10-14 140445" src="https://github.com/user-attachments/assets/1dafcbfd-4f1c-4554-81de-12fd2135a5ff" />
 
-An adventurer facing a difficult dungeon without and with the help of Demokratia
+_An adventurer facing a difficult dungeon without and with the help of Demokratia_
 
 ## Engineering is Important
 While a lot of combat related UI modifications tend to be designed to be constantly maintained by the author, this is not the case with Demokratia. Demokratia is designed to be as maintenance free as possible to show what can be done with engineering solutions instead of raw manpower. These engineering solutions could be very easily appropriated by the The Watcher, making the life of all the peoples of Azeroth a lot better.
