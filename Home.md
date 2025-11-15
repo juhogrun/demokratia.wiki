@@ -8,7 +8,7 @@ Demokratia is an idea. World of Warcraft is mostly structured as an oligarchy, w
 
 ***
 
-[Midnight](A New Hope)
+[Midnight](A-New-Hope)
 
 ***
 
