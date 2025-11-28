@@ -12,6 +12,8 @@ Demokratia is an idea. World of Warcraft is mostly structured as an oligarchy, w
 
 # [Midnight news](A-New-Hope)
 
+Demokratia will be back in Midnight!
+
 ***
 
 Onwards to [Propaganda](Propaganda)! Or skip straight to the [Design Document](The-Motivation)? Or are you just interested in the [Downloads](Downloads)? Or perhaps you want to see some [Screenshots and Videos](Gallery)?
