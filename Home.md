@@ -4,7 +4,7 @@
 
 <img width="118" height="174" alt="502295336-b2e69d3e-346f-4f60-a4c9-68226501ffa6" src="https://github.com/user-attachments/assets/4c920f48-877e-482e-88fd-65f73bc3b820" />
 
-Demokratia is a set of one man's ideal UI modifications for World of Warcraft. It includes all the essential tools a PUG group needs in a Mythic+ dungeon. Demokratia has a robust stop, silence and interrupt sequencer that can bring premade-like coordination to PUGs. It also assigns interrupt targets to players during the pull. [Download](Downloads) and share!
+Demokratia is a set of ideal UI modifications for World of Warcraft. It includes all the essential tools a pick-up group needs in a Mythic+ dungeon. Demokratia has a robust stop, silence and interrupt sequencer that can bring premade-like coordination to PUGs. It also assigns interrupt targets to players during the pull. [Download](Downloads) and share!
 
 Demokratia is an idea. World of Warcraft is mostly structured as an oligarchy, where a few carry the masses. Demokratia helps everyone be their own master by giving the the tools they deserve. Spread the knowledge, spread the power. Together we are stronger.
 
